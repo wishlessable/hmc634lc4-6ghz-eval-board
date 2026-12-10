@@ -1,0 +1,9 @@
+*.kicad_prl
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+__pycache__/
+*.py[cod]
+*.asv

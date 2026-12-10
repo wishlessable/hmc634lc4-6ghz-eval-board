@@ -1,0 +1,326 @@
+(kicad_symbol_lib (version 20231120) (generator "kicad_symbol_editor")
+(symbol "HMC634LC4" (pin_names (offset 0.85) )
+(exclude_from_sim yes) (in_bom yes) (on_board yes)
+(property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "HMC634LC4" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "HMC634_RevA:HMC634LC4_LC4_Eval115855" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/hmc634.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "HMC634LC4_0_1" (rectangle (start -15.24 16.51) (end 15.24 -40.64) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "HMC634LC4_1_1" (pin input line (at -20.32 12.7 0) (length 5.08) (name "RFIN" (effects (font (size 1.02 1.02)))) (number "3" (effects (font (size 1.02 1.02))))) (pin power_in line (at -20.32 5.08 0) (length 5.08) (name "VDD1" (effects (font (size 1.02 1.02)))) (number "24" (effects (font (size 1.02 1.02))))) (pin power_in line (at -20.32 0 0) (length 5.08) (name "VDD2" (effects (font (size 1.02 1.02)))) (number "22" (effects (font (size 1.02 1.02))))) (pin power_in line (at -20.32 -5.08 0) (length 5.08) (name "VDD3" (effects (font (size 1.02 1.02)))) (number "20" (effects (font (size 1.02 1.02))))) (pin power_in line (at -20.32 -10.16 0) (length 5.08) (name "VDD4" (effects (font (size 1.02 1.02)))) (number "19" (effects (font (size 1.02 1.02))))) (pin power_in line (at -20.32 -17.78 0) (length 5.08) (name "VGG" (effects (font (size 1.02 1.02)))) (number "9" (effects (font (size 1.02 1.02))))) (pin output line (at 20.32 12.7 180) (length 5.08) (name "RFOUT" (effects (font (size 1.02 1.02)))) (number "16" (effects (font (size 1.02 1.02))))) (pin power_in line (at 20.32 5.08 180) (length 5.08) (name "GND" (effects (font (size 1.02 1.02)))) (number "2" (effects (font (size 1.02 1.02))))) (pin power_in line (at 20.32 2.54 180) (length 5.08) (name "GND" (effects (font (size 1.02 1.02)))) (number "4" (effects (font (size 1.02 1.02))))) (pin power_in line (at 20.32 0.0 180) (length 5.08) (name "GND" (effects (font (size 1.02 1.02)))) (number "15" (effects (font (size 1.02 1.02))))) (pin power_in line (at 20.32 -2.54 180) (length 5.08) (name "GND" (effects (font (size 1.02 1.02)))) (number "17" (effects (font (size 1.02 1.02))))) (pin power_in line (at 20.32 -5.08 180) (length 5.08) (name "EP" (effects (font (size 1.02 1.02)))) (number "25" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -7.62 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "1" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -10.16 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "5" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -12.7 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "6" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -15.24 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "7" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -17.78 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "8" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -20.32 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "10" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -22.86 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "11" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -25.4 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "12" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -27.94 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "13" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -30.48 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "14" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -33.02 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "18" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -35.56 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "21" (effects (font (size 1.02 1.02))))) (pin passive line (at 20.32 -38.1 180) (length 5.08) (name "NC" (effects (font (size 1.02 1.02)))) (number "23" (effects (font (size 1.02 1.02))))))
+)
+(symbol "K_Jack_2p92" (pin_names (offset 0.85) (hide yes))
+(exclude_from_sim yes) (in_bom yes) (on_board yes)
+(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "2.92 mm K Jack" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.samtec.com/products/292-j-p-ep-st-el-01" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "K_Jack_2p92_0_1" (circle (center 0 0) (radius 2.286) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center 0 0) (radius 1.27) (stroke (width 0.254) (type default)) (fill (type none))))
+(symbol "K_Jack_2p92_1_1" (pin passive line (at 6.35 0 180) (length 5.08) (name "RF" (effects (font (size 1.02 1.02)))) (number "1" (effects (font (size 1.02 1.02))))) (pin passive line (at 0 -6.35 90) (length 4.064) (name "Shield" (effects (font (size 1.02 1.02)))) (number "2" (effects (font (size 1.02 1.02))))))
+)
+(symbol "Bench_Power_3" (pin_names (offset 0.85) )
+(exclude_from_sim yes) (in_bom yes) (on_board yes)
+(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Bench DC In" (at 0 0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-3-508-1715734" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+(symbol "Bench_Power_3_0_1" (rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+(symbol "Bench_Power_3_1_1" (pin passive line (at 10.16 2.54 180) (length 5.08) (name "VDD" (effects (font (size 1.02 1.02)))) (number "1" (effects (font (size 1.02 1.02))))) (pin passive line (at 10.16 0 180) (length 5.08) (name "GND" (effects (font (size 1.02 1.02)))) (number "2" (effects (font (size 1.02 1.02))))) (pin passive line (at 10.16 -2.54 180) (length 5.08) (name "VGG" (effects (font (size 1.02 1.02)))) (number "3" (effects (font (size 1.02 1.02))))))
+)
+
+	(symbol "TLV1832"
+		(pin_names
+			(offset 0.127)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 3.81 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV1832"
+			(at 6.35 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:VSSOP-8_3x3mm_P0.65mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv1832.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40 V dual push-pull comparator with high-impedance power-on reset"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "dual comparator push-pull"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* SOP*5.28x5.23mm*P1.27mm* VSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+				(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TLV1832_1_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 -0.508) (xy 2.794 -0.508) (xy 3.302 0) (xy 2.794 0.508) (xy 2.286 0) (xy 2.794 -0.508)
+					(xy 2.286 -0.508)
+				)
+				(stroke
+					(width 0.127)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TLV1832_2_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 -0.508) (xy 2.794 -0.508) (xy 3.302 0) (xy 2.794 0.508) (xy 2.286 0) (xy 2.794 -0.508)
+					(xy 2.286 -0.508)
+				)
+				(stroke
+					(width 0.127)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TLV1832_3_1"
+			(pin power_in line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 7.62 270)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	(embedded_fonts no)
+	)
+)

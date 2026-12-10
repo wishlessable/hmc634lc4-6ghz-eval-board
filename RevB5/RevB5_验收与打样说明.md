@@ -26,7 +26,7 @@ J1/J2 是唯一获准的板边例外。其他元件庭院、信号焊盘、非�
 
 - **KiCad/**：可编辑 Rev B5 .kicad_pro / .kicad_sch / .kicad_pcb、原理图 PDF、顶层装配 PDF、BOM。
 - **Fabrication/**：正式主板 Gerber、字节未改的原 THRU Gerber、BOM、装配图、下单与 CAM 确认说明。旧复核 Gerber 不在本分支。
-- **Verification/**、**sim/evidence/**、**sim/dc/**、**bench/**：逐层/逐孔核对、仿真、台架卡、记录模板。不抽点波形不纳入 Git；可按复现说明重新生成至 sim/evidence/raw。
+- **Verification/**、**sim/evidence/**、**sim/dc/**、**bench/**：逐层/逐孔核对、仿真、台架卡、记录模板。原始未抽点波形见 [sim/evidence/raw](sim/evidence/raw/)。
 - **release/REPRODUCE.md**：一键命令及先决条件；按 release/Reproduce_RevB5.ps1 运行。逐文件校验见 **SHA256SUMS**。
 
 主要 SHA-256：

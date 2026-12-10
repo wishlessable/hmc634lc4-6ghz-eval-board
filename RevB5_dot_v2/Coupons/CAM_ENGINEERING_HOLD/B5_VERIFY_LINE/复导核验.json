@@ -1,0 +1,8 @@
+{
+  "status": "ENGINEERING_HOLD_NOT_FOR_FAB",
+  "verified_existing_zip_sha256": "7b93b00cf85e2dbdbf5e864f098f6b602014818101488225b1093d335f81bba8",
+  "source_pcb_sha256": "3f1bd1dc9cfa56802de6dd6a1ebaf8cdeb5626becc696b41bd2bc2f9d32da907",
+  "geometry_and_DRILL_members_match_after_timestamp_normalization": 14,
+  "additional_FAB_NOTES_and_process_table_members_byte_equal": 2,
+  "CRC_ok": true
+}

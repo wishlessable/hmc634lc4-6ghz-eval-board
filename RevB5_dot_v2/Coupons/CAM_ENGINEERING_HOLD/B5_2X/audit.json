@@ -1,0 +1,163 @@
+{
+  "verified_existing_zip_sha256": null,
+  "status": "ENGINEERING_HOLD_NOT_FOR_FAB",
+  "main_board_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+  "pcb_sha256": "45e67b4002786abdeb498e074be129e9031aea93faeaa2a88f7b889ac9c3eb94",
+  "zip_sha256": "58caf3ba3b00d10a039a5fb8ceb16e0e85f619f799b3ef17482515d74aeae5e5",
+  "kicad_cli": "10.0.8",
+  "pcb_reexport_14_members_equal_except_creation_time": true,
+  "B_Mask_thermal_rectangle_bounds_Gerber_mm": [
+    [
+      118.4,
+      118.6378,
+      -102.6,
+      -97.4
+    ],
+    [
+      118.6378,
+      118.8756,
+      -102.6,
+      -97.4
+    ]
+  ],
+  "F_Mask_25um_opening_region_bounds_Gerber_xmin_xmax_ymin_ymax_mm": [
+    [
+      118.6128,
+      118.6378,
+      -101.402,
+      -101.098
+    ],
+    [
+      118.6128,
+      118.6378,
+      -100.902,
+      -100.598
+    ],
+    [
+      118.6128,
+      118.6378,
+      -100.402,
+      -100.098
+    ],
+    [
+      118.6128,
+      118.6378,
+      -99.902,
+      -99.598
+    ],
+    [
+      118.6128,
+      118.6378,
+      -99.402,
+      -99.098
+    ],
+    [
+      118.6128,
+      118.6378,
+      -98.902,
+      -98.598
+    ],
+    [
+      118.6378,
+      118.6628,
+      -101.402,
+      -101.098
+    ],
+    [
+      118.6378,
+      118.6628,
+      -100.902,
+      -100.598
+    ],
+    [
+      118.6378,
+      118.6628,
+      -100.402,
+      -100.098
+    ],
+    [
+      118.6378,
+      118.6628,
+      -99.902,
+      -99.598
+    ],
+    [
+      118.6378,
+      118.6628,
+      -99.402,
+      -99.098
+    ],
+    [
+      118.6378,
+      118.6628,
+      -98.902,
+      -98.598
+    ]
+  ],
+  "POFV_count": 85,
+  "critical_launch_POFV_count": 20,
+  "open_PTH_count": 4,
+  "NPTH_count": 0,
+  "profile_limits_mm": {
+    "J1_MainBoard_launch_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 4.1498766202574533e-07,
+      "L2_errors": 0,
+      "intervals": 51
+    },
+    "J1_MainBoard_maskstep_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 8.099800016814207e-08,
+      "L2_errors": 0,
+      "intervals": 9
+    },
+    "J1_MainBoard_u1_taper_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 5.7319670597855144e-05,
+      "archived_profile_delta_mm": 5.7286841016288004e-05,
+      "L2_errors": 0,
+      "intervals": 11
+    },
+    "J1_uniform": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 22
+    },
+    "J1_tip_remainder": {
+      "source_max_width_or_mean_gap_delta_mm": 8.433276297246939e-05,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 1
+    },
+    "J2_MainBoard_launch_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 3.885740174208729e-06,
+      "L2_errors": 0,
+      "intervals": 74
+    },
+    "J2_MainBoard_maskstep_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 1.1596182634410201e-06,
+      "L2_errors": 0,
+      "intervals": 17
+    },
+    "J2_MainBoard_u1_taper_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 5.786847503139181e-05,
+      "archived_profile_delta_mm": 5.728680553000742e-05,
+      "L2_errors": 0,
+      "intervals": 12
+    },
+    "J2_uniform": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 20
+    },
+    "J2_tip_remainder": {
+      "source_max_width_or_mean_gap_delta_mm": 8.487555618184872e-05,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 1
+    }
+  }
+}

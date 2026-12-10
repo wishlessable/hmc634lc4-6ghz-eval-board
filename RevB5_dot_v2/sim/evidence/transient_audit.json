@@ -1,0 +1,151 @@
+{
+  "results": [
+    {
+      "family": "core",
+      "expected": 30,
+      "actual": 30,
+      "pass_count": 30,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "normal",
+      "expected": 22,
+      "actual": 22,
+      "pass_count": 22,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "warm",
+      "expected": 12,
+      "actual": 12,
+      "pass_count": 12,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "cold",
+      "expected": 128,
+      "actual": 128,
+      "pass_count": 128,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "asym",
+      "expected": 108,
+      "actual": 108,
+      "pass_count": 108,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "warm_tight",
+      "expected": 12,
+      "actual": 12,
+      "pass_count": 12,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "cold_tight",
+      "expected": 128,
+      "actual": 128,
+      "pass_count": 128,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "asym_tight",
+      "expected": 108,
+      "actual": 108,
+      "pass_count": 108,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "ripple_lowtrip",
+      "expected": 12,
+      "actual": 12,
+      "pass_count": 12,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "grayzone",
+      "expected": 12,
+      "actual": 12,
+      "pass_count": 11,
+      "fail_count": 1,
+      "solver_errors": 0,
+      "class_": "EXTRA_SPEC_DIAGNOSTIC",
+      "failed_cases": [
+        "diag_high_2.35V_20us"
+      ]
+    },
+    {
+      "family": "bounded_grayzone",
+      "expected": 13,
+      "actual": 13,
+      "pass_count": 13,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "EXTRA_SPEC_DIAGNOSTIC",
+      "failed_cases": []
+    },
+    {
+      "family": "forced_bus",
+      "expected": 24,
+      "actual": 24,
+      "pass_count": 24,
+      "fail_count": 0,
+      "solver_errors": 0,
+      "class_": "MANDATORY_OR_EXTRA_REGRESSION",
+      "failed_cases": []
+    },
+    {
+      "family": "historical_b4",
+      "expected": 33,
+      "actual": 33,
+      "pass_count": 33,
+      "fail_count": 0,
+      "class_": "MANDATORY"
+    },
+    {
+      "family": "historical_b3",
+      "expected": 21,
+      "actual": 21,
+      "pass_count": 21,
+      "fail_count": 0,
+      "class_": "MANDATORY"
+    },
+    {
+      "family": "fault_settle",
+      "expected": 30,
+      "actual": 30,
+      "pass_count": 30,
+      "fail_count": 0,
+      "class_": "27OHM_AND_100K_DIAGNOSTIC"
+    }
+  ],
+  "hard_discrepancies": []
+}

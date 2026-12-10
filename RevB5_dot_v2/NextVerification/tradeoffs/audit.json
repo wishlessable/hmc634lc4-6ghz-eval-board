@@ -1,0 +1,68 @@
+{
+  "source_sha256": {
+    "KiCad/HMC634LC4_6GHz_RevB5.kicad_pcb": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+    "KiCad/HMC634LC4_6GHz_RevB5_BOM.csv": "cd31341edb4763472459379a4cb03cd9545160e9e1b97ba40db7d7df1c6046ae",
+    "Verification/RevB5_Netlist.xml": "e7a5ad2c570417b9752c62d0b39b84f9f225e8b3c956488b74cb880dc7ee05a9",
+    "Verification/RF/replay_main_6GHz.csv": "294e6ece425db2fb59adab3483bc29c56faa47586b92dcd405a48ac6115f7c4e",
+    "Verification/RF/replay_5to8GHz.csv": "107236d4a809b5ae5e5b97e9acf75ab8c93df360ee756689d66383b7187b7f9d"
+  },
+  "population": {
+    "pcb_footprints": 91,
+    "schematic_refs": 84,
+    "purchased_refs": 81,
+    "purchase_groups": 43,
+    "U1_empty_population": 80,
+    "bare_pads": [
+      "TP1",
+      "TP2",
+      "TP3"
+    ],
+    "pcb_only": [
+      "FID1",
+      "FID2",
+      "FID3",
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "RF_core_with_DCconnector_and_15_bypass": 19,
+    "remaining_bias_supply_protection_and_support_not_pure_safety": 62,
+    "purchase_ref_prefix_counts": {
+      "C": 24,
+      "D": 12,
+      "J": 3,
+      "Q": 6,
+      "R": 28,
+      "U": 7,
+      "Z": 1
+    }
+  },
+  "RF_nets": {
+    "/RF_IN": [
+      "J1.1",
+      "U1.3"
+    ],
+    "/RF_OUT": [
+      "J2.1",
+      "U1.16"
+    ]
+  },
+  "model_6GHz_50ohm": {
+    "S11_nominal_dB": -25.524597165088913,
+    "S21_nominal_dB": -0.5042934736556871,
+    "min_max_single_end_IL_dB": [
+      0.4895672142258283,
+      0.5254365827162549
+    ],
+    "two_identical_ends_scalar_IL_dB_not_deembedding": 1.0085869473113742,
+    "THRU_nominal_S21_dB": -1.0963627401335587,
+    "nominal_fractional_power_and_loss": {
+      "reflected": 0.002802465555571945,
+      "transmitted": 0.8903702749617992,
+      "unreturned_untransmitted": 0.10682725948262883,
+      "input_mismatch_dB": 0.012188039533659304,
+      "accepted_to_matched_output_loss_dB": 0.4921054341220278
+    }
+  }
+}

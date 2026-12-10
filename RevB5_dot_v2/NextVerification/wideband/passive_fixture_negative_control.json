@@ -1,0 +1,43 @@
+{
+  "source": "passive-fixture",
+  "plane": "coax mating plane to U1 pad edge (passive fixture)",
+  "bias_and_temperature": "no active device; simulated nominal fixture",
+  "input_sha256": "a4362578ece989dd78f6b5957729133a3eb136bb7553116883ca8a000cd0ebf5",
+  "input_filename": "MainBoard_W18_SinglePort_ToU1.s2p",
+  "requested_GHz": [
+    5.0,
+    20.0
+  ],
+  "available_GHz": [
+    5.0,
+    8.0
+  ],
+  "span_covers_request": false,
+  "samples_total": 301,
+  "samples_inside_request": 301,
+  "evaluated_bracketing_samples": 301,
+  "max_spacing_GHz": 0.010000000000000675,
+  "max_allowed_spacing_GHz": 0.01,
+  "complex_error_disks": null,
+  "nominal_sample_failures": 0,
+  "S12_le_error_count": 0,
+  "bounded_not_proven": null,
+  "K_min": {
+    "value": 1.004709069161028,
+    "f_GHz": 5.0
+  },
+  "abs_delta_max": {
+    "value": 0.9076159032028468,
+    "f_GHz": 5.0
+  },
+  "mu_min": {
+    "value": 1.0936893639052903,
+    "f_GHz": 5.0
+  },
+  "mu_prime_min": {
+    "value": 1.0995603958961369,
+    "f_GHz": 5.0
+  },
+  "screen_only": "Not a hardware release, nor proof between points, at other biases, or against internal and out-of-band modes.",
+  "grid_and_bounds_screen": "INCOMPLETE_OR_NOT_PROVEN"
+}

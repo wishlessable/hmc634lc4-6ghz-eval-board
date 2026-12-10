@@ -1,0 +1,316 @@
+{
+  "status": "MODEL ONLY / HOLD",
+  "pcb_sha": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+  "board_geometry": {
+    "sha256_pcb": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+    "bounds_mm": [
+      42.0,
+      40.0
+    ],
+    "bottom_window_mm": [
+      5.2,
+      5.2
+    ],
+    "ep_copper_side_mm": 2.794,
+    "gnd_vias_xy_mm": [
+      [
+        120.136,
+        99.136
+      ],
+      [
+        120.136,
+        100.0
+      ],
+      [
+        120.136,
+        100.864
+      ],
+      [
+        121.0,
+        99.136
+      ],
+      [
+        121.0,
+        100.0
+      ],
+      [
+        121.0,
+        100.864
+      ],
+      [
+        121.864,
+        99.136
+      ],
+      [
+        121.864,
+        100.0
+      ],
+      [
+        121.864,
+        100.864
+      ]
+    ],
+    "via_drill_mm": 0.3
+  },
+  "stack": {
+    "gap_mm": [
+      0.73,
+      0.8300000000000001
+    ],
+    "compression_percent": [
+      9.230096237970242,
+      34.68146027201146
+    ],
+    "xy_window_side_margin_mm": 0.3000000000000001,
+    "fit_only": true
+  },
+  "heater": {
+    "film_assumed_NiCr_resistivity_ohm_m": 1.1e-06,
+    "trace_length_mm": 12.483318379996192,
+    "R_ohm_nom": 68.65825108997906,
+    "conditional_IV": {
+      "0.3": [
+        0.0661019481363141,
+        4.538444152679827
+      ],
+      "0.65": [
+        0.09729943312305532,
+        6.680408910275357
+      ],
+      "0.9": [
+        0.1144919326513789,
+        7.860815859755345
+      ]
+    },
+    "reference_temperature_drop_C_at_0p9W_0p25mm_Alumina_20WmK": 1.8
+  },
+  "rect_area_net_mm2": 1314.5231229909807,
+  "conditional_example_only": {
+    "Ta_upper_C": 26,
+    "P_upper_W": 0.91,
+    "theta_ext_upper_K_W": 32,
+    "theta_ch_pkg_upper_K_W": 92,
+    "Tpkg_upper_C": 55.120000000000005,
+    "Tch_upper_C": 138.84,
+    "not_measured": true
+  },
+  "ideal_passive_70C_0p90W_Tch_C": 150.514,
+  "z_stack_mm": {
+    "base_floor": 0,
+    "plinth": 1.22,
+    "board_underside_near_U1_nominal": 2.0,
+    "base_bottom": -6
+  },
+  "min_screw_hole_to_side_cut_mm": 1.765299999999997,
+  "j3_pad_to_slot_y_mm": 2.35,
+  "thermal_cases": [
+    {
+      "board": "mid",
+      "pad": "PAD30",
+      "mount": "free_plate",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 15.234375000000005,
+      "Rext": 42.96049388583931,
+      "Tpkg_model_C": 63.66444449725538,
+      "Tchannel_model_C": 144.17844449725538,
+      "screen_model_only": true
+    },
+    {
+      "board": "mid",
+      "pad": "PAD30",
+      "mount": "free_plate",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 15.234375000000005,
+      "Rext": 42.96049388583931,
+      "Tpkg_model_C": 108.66444449725537,
+      "Tchannel_model_C": 189.17844449725538,
+      "screen_model_only": false
+    },
+    {
+      "board": "mid",
+      "pad": "PAD30",
+      "mount": "external_sink_assumed",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 6.0,
+      "R_TIM_K_W": 15.234375000000005,
+      "Rext": 25.56891945919683,
+      "Tpkg_model_C": 48.01202751327715,
+      "Tchannel_model_C": 128.52602751327714,
+      "screen_model_only": true
+    },
+    {
+      "board": "mid",
+      "pad": "PAD30",
+      "mount": "external_sink_assumed",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 6.0,
+      "R_TIM_K_W": 15.234375000000005,
+      "Rext": 25.56891945919683,
+      "Tpkg_model_C": 93.01202751327715,
+      "Tchannel_model_C": 173.52602751327714,
+      "screen_model_only": false
+    },
+    {
+      "board": "mid",
+      "pad": "PAD60",
+      "mount": "free_plate",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 8.125000000000004,
+      "Rext": 42.52136419027483,
+      "Tpkg_model_C": 63.26922777124735,
+      "Tchannel_model_C": 143.78322777124734,
+      "screen_model_only": true
+    },
+    {
+      "board": "mid",
+      "pad": "PAD60",
+      "mount": "free_plate",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 8.125000000000004,
+      "Rext": 42.52136419027483,
+      "Tpkg_model_C": 108.26922777124736,
+      "Tchannel_model_C": 188.78322777124737,
+      "screen_model_only": false
+    },
+    {
+      "board": "mid",
+      "pad": "PAD60",
+      "mount": "external_sink_assumed",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 6.0,
+      "R_TIM_K_W": 8.125000000000004,
+      "Rext": 22.486335330567556,
+      "Tpkg_model_C": 45.2377017975108,
+      "Tchannel_model_C": 125.7517017975108,
+      "screen_model_only": true
+    },
+    {
+      "board": "mid",
+      "pad": "PAD60",
+      "mount": "external_sink_assumed",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 6.0,
+      "R_TIM_K_W": 8.125000000000004,
+      "Rext": 22.486335330567556,
+      "Tpkg_model_C": 90.2377017975108,
+      "Tchannel_model_C": 170.7517017975108,
+      "screen_model_only": false
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD30",
+      "mount": "free_plate",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 20.263671875000004,
+      "Rext": 73.32864880008349,
+      "Tpkg_model_C": 90.99578392007514,
+      "Tchannel_model_C": 171.50978392007514,
+      "screen_model_only": false
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD30",
+      "mount": "free_plate",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 20.263671875000004,
+      "Rext": 73.32864880008349,
+      "Tpkg_model_C": 135.99578392007516,
+      "Tchannel_model_C": 216.50978392007517,
+      "screen_model_only": false
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD30",
+      "mount": "external_sink_assumed",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 15.0,
+      "R_TIM_K_W": 20.263671875000004,
+      "Rext": 49.064988971694426,
+      "Tpkg_model_C": 69.15849007452499,
+      "Tchannel_model_C": 149.672490074525,
+      "screen_model_only": true
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD30",
+      "mount": "external_sink_assumed",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 15.0,
+      "R_TIM_K_W": 20.263671875000004,
+      "Rext": 49.064988971694426,
+      "Tpkg_model_C": 114.15849007452499,
+      "Tchannel_model_C": 194.672490074525,
+      "screen_model_only": false
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD60",
+      "mount": "free_plate",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 10.807291666666668,
+      "Rext": 72.12448513010953,
+      "Tpkg_model_C": 89.91203661709858,
+      "Tchannel_model_C": 170.4260366170986,
+      "screen_model_only": false
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD60",
+      "mount": "free_plate",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 126.78869146663934,
+      "R_TIM_K_W": 10.807291666666668,
+      "Rext": 72.12448513010953,
+      "Tpkg_model_C": 134.91203661709858,
+      "Tchannel_model_C": 215.4260366170986,
+      "screen_model_only": false
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD60",
+      "mount": "external_sink_assumed",
+      "Ta_C": 25,
+      "p_W": 0.9,
+      "R_sink_ambient": 15.0,
+      "R_TIM_K_W": 10.807291666666668,
+      "Rext": 45.024850439534426,
+      "Tpkg_model_C": 65.52236539558098,
+      "Tchannel_model_C": 146.03636539558096,
+      "screen_model_only": true
+    },
+    {
+      "board": "adverse",
+      "pad": "PAD60",
+      "mount": "external_sink_assumed",
+      "Ta_C": 70,
+      "p_W": 0.9,
+      "R_sink_ambient": 15.0,
+      "R_TIM_K_W": 10.807291666666668,
+      "Rext": 45.024850439534426,
+      "Tpkg_model_C": 110.52236539558098,
+      "Tchannel_model_C": 191.03636539558096,
+      "screen_model_only": false
+    }
+  ]
+}

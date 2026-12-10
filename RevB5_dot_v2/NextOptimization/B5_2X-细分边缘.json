@@ -1,0 +1,80 @@
+{
+  "archived_profile_comparison": {
+    "J1_MainBoard_launch_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 4.1498766202574533e-07,
+      "L2_errors": 0,
+      "intervals": 51
+    },
+    "J1_MainBoard_maskstep_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 8.099800016814207e-08,
+      "L2_errors": 0,
+      "intervals": 9
+    },
+    "J1_MainBoard_u1_taper_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 5.7319670597855144e-05,
+      "archived_profile_delta_mm": 5.7286841016288004e-05,
+      "L2_errors": 0,
+      "intervals": 11
+    },
+    "J1_uniform": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 22
+    },
+    "J1_tip_remainder": {
+      "source_max_width_or_mean_gap_delta_mm": 8.433276297246939e-05,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 1
+    },
+    "J2_MainBoard_launch_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 3.885740174208729e-06,
+      "L2_errors": 0,
+      "intervals": 74
+    },
+    "J2_MainBoard_maskstep_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": 1.1596182634410201e-06,
+      "L2_errors": 0,
+      "intervals": 17
+    },
+    "J2_MainBoard_u1_taper_profile.csv": {
+      "source_max_width_or_mean_gap_delta_mm": 5.786847503139181e-05,
+      "archived_profile_delta_mm": 5.728680553000742e-05,
+      "L2_errors": 0,
+      "intervals": 12
+    },
+    "J2_uniform": {
+      "source_max_width_or_mean_gap_delta_mm": 0.0,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 20
+    },
+    "J2_tip_remainder": {
+      "source_max_width_or_mean_gap_delta_mm": 8.487555618184872e-05,
+      "archived_profile_delta_mm": null,
+      "L2_errors": 0,
+      "intervals": 1
+    }
+  },
+  "separate_edges": {
+    "J1": {
+      "positive_copper_edge_mm": 7.654431936066075e-07,
+      "negative_copper_edge_mm": 2.3324486471409944e-07,
+      "positive_gap_mm": 8.38303782585148e-05,
+      "negative_gap_mm": 8.483514768649336e-05,
+      "L2_errors": 0
+    },
+    "J2": {
+      "positive_copper_edge_mm": 7.65487491963257e-07,
+      "negative_copper_edge_mm": 2.3320056462272643e-07,
+      "positive_gap_mm": 8.391937786352e-05,
+      "negative_gap_mm": 8.583173450031623e-05,
+      "L2_errors": 0
+    }
+  }
+}

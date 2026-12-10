@@ -1,0 +1,36 @@
+{
+  "kind": "independent cloud evidence; engineering prototype, not CAM, VNA or a8b4c7a validation",
+  "kicad_cli": "10.0.8",
+  "coupons": {
+    "B5_2X": {
+      "pcb_sha256": "45e67b4002786abdeb498e074be129e9031aea93faeaa2a88f7b889ac9c3eb94",
+      "ERC": 0,
+      "DRC": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "max_width_or_average_gap_mismatch_um": 0.08487555618184872,
+      "L2_centerline_errors": 0,
+      "verified_existing_zip_sha256": "58caf3ba3b00d10a039a5fb8ceb16e0e85f619f799b3ef17482515d74aeae5e5",
+      "pcb_reexport_14_members_equal_except_creation_time": true,
+      "POFV_count": 85,
+      "critical_launch_POFV_count": 20,
+      "open_PTH_count": 4,
+      "NPTH_count": 0
+    },
+    "B5_VERIFY_LINE": {
+      "pcb_sha256": "3f1bd1dc9cfa56802de6dd6a1ebaf8cdeb5626becc696b41bd2bc2f9d32da907",
+      "ERC": 0,
+      "DRC": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "max_width_or_average_gap_mismatch_um": 0.0005322869272295083,
+      "L2_centerline_errors": 0,
+      "verified_existing_zip_sha256": "7b93b00cf85e2dbdbf5e864f098f6b602014818101488225b1093d335f81bba8",
+      "pcb_reexport_14_members_equal_except_creation_time": true,
+      "POFV_count": 93,
+      "critical_launch_POFV_count": 20,
+      "open_PTH_count": 4,
+      "NPTH_count": 0
+    }
+  }
+}

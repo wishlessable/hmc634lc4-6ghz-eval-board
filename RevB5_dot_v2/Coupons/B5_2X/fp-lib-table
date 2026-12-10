@@ -1,0 +1,2 @@
+(fp_lib_table (version 7)
+  (lib (name "HMC634_RevA")(type "KiCad")(uri "${KIPRJMOD}/../../KiCad/HMC634_RevA.pretty")(options "")(descr "Locked main-board library")))

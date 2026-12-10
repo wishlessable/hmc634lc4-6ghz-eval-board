@@ -1,0 +1,48 @@
+{
+  "board_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+  "corridor_abs_mm": [
+    99.0,
+    97.5,
+    143.0,
+    102.0
+  ],
+  "zone_copper_xor_mm2_full_declared_corridor": {
+    "B.Cu:GND": 0.000120488,
+    "F.Cu:GND": 0.000120488,
+    "In1.Cu:GND": 0.000120488,
+    "In2.Cu:GND": 0.000704054307
+  },
+  "zone_copper_xor_mm2_without_last_0p1mm_fringe": {
+    "B.Cu:GND": 0.0,
+    "F.Cu:GND": 0.0,
+    "In1.Cu:GND": 0.0,
+    "In2.Cu:GND": 0.0
+  },
+  "back_mask_shapes_immutable": true,
+  "back_mask_windows_dimensions_mm": [
+    [
+      5.2,
+      5.2
+    ]
+  ],
+  "stackup_serialized_identical": true,
+  "L2_only_GND_pour": true,
+  "silkscreen_revisions_pass": true,
+  "top_dim": [
+    "REV B5",
+    "3:VGG",
+    "2:GND",
+    "1:+5V",
+    "IN",
+    "OUT"
+  ],
+  "bottom_dim": [
+    "J3: 1:+5V(4.85-5.15V)  2:GND  3:VGG",
+    "OVP: 5.25V (<=5.40V) / START TP3<=-1.84V",
+    "FIRST U1 ON: SEE B5 CC TEST CARD",
+    "HEATSINK PAD -> USE THERMAL PAD",
+    "HMC634LC4  6 GHz  REV B5 (W18/B50)"
+  ],
+  "whole_corridor_zone_copper_byte_geometry_equivalent": false,
+  "passed": true
+}

@@ -1,0 +1,22 @@
+{
+  "schematic_refs": 84,
+  "board_refs": 91,
+  "purchase_refs": 81,
+  "purchase_groups": 43,
+  "pcb_only": [
+    "FID1",
+    "FID2",
+    "FID3",
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+  ],
+  "bare_pads": [
+    "TP1",
+    "TP2",
+    "TP3"
+  ],
+  "errors": [],
+  "passed": true
+}

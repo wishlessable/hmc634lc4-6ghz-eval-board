@@ -1,0 +1,8 @@
+test_active_asymmetric_deembedding (test_fixture_check.Checks.test_active_asymmetric_deembedding) ... ok
+test_current_design (test_fixture_check.Checks.test_current_design) ... ok
+test_file_entrypoints_and_guards (test_fixture_check.Checks.test_file_entrypoints_and_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.037s
+
+OK

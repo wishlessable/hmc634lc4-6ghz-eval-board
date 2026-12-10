@@ -1,0 +1,6 @@
+# Paths relative to the engineering package root (not the Git repo root).
+# Exact names and narrowly scoped selectors only. No general globbing.
+KiCad/*.kicad_prl
+sim/evidence/raw/
+RevB5_波形01_断线棕断与POR.zip
+RevB5_波形02_强制芯片供电轨.zip

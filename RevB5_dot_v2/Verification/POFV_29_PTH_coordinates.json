@@ -1,0 +1,297 @@
+{
+  "pth_file": "HMC634LC4_6GHz_RevB5-PTH.drl",
+  "matches": [
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 100.9,
+      "pcb_y_excellon_mm": -101.55,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 100.9,
+      "PTH_y_mm": -101.55,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 100.9,
+      "pcb_y_excellon_mm": -97.95,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 100.9,
+      "PTH_y_mm": -97.95,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 103.2,
+      "pcb_y_excellon_mm": -100.61,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 103.2,
+      "PTH_y_mm": -100.61,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 103.2,
+      "pcb_y_excellon_mm": -98.89,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 103.2,
+      "PTH_y_mm": -98.89,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 104.4,
+      "pcb_y_excellon_mm": -100.61,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 104.4,
+      "PTH_y_mm": -100.61,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 104.4,
+      "pcb_y_excellon_mm": -98.89,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 104.4,
+      "PTH_y_mm": -98.89,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 104.5,
+      "pcb_y_excellon_mm": -101.55,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 104.5,
+      "PTH_y_mm": -101.55,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 104.5,
+      "pcb_y_excellon_mm": -97.95,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 104.5,
+      "PTH_y_mm": -97.95,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 105.6,
+      "pcb_y_excellon_mm": -100.61,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 105.6,
+      "PTH_y_mm": -100.61,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 105.6,
+      "pcb_y_excellon_mm": -98.89,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 105.6,
+      "PTH_y_mm": -98.89,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 120.136,
+      "pcb_y_excellon_mm": -100.864,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 120.136,
+      "PTH_y_mm": -100.864,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 120.136,
+      "pcb_y_excellon_mm": -100.0,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 120.136,
+      "PTH_y_mm": -100.0,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 120.136,
+      "pcb_y_excellon_mm": -99.136,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 120.136,
+      "PTH_y_mm": -99.136,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 121.0,
+      "pcb_y_excellon_mm": -100.864,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 121.0,
+      "PTH_y_mm": -100.864,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 121.0,
+      "pcb_y_excellon_mm": -100.0,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 121.0,
+      "PTH_y_mm": -100.0,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 121.0,
+      "pcb_y_excellon_mm": -99.136,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 121.0,
+      "PTH_y_mm": -99.136,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 121.864,
+      "pcb_y_excellon_mm": -100.864,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 121.864,
+      "PTH_y_mm": -100.864,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 121.864,
+      "pcb_y_excellon_mm": -100.0,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 121.864,
+      "PTH_y_mm": -100.0,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "U1_EP",
+      "pcb_x_mm": 121.864,
+      "pcb_y_excellon_mm": -99.136,
+      "drill_diameter_mm": 0.3,
+      "PTH_x_mm": 121.864,
+      "PTH_y_mm": -99.136,
+      "PTH_diameter_mm": 0.3,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 136.4,
+      "pcb_y_excellon_mm": -100.61,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 136.4,
+      "PTH_y_mm": -100.61,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 136.4,
+      "pcb_y_excellon_mm": -98.89,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 136.4,
+      "PTH_y_mm": -98.89,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 137.5,
+      "pcb_y_excellon_mm": -101.55,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 137.5,
+      "PTH_y_mm": -101.55,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 137.5,
+      "pcb_y_excellon_mm": -97.95,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 137.5,
+      "PTH_y_mm": -97.95,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 137.6,
+      "pcb_y_excellon_mm": -100.61,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 137.6,
+      "PTH_y_mm": -100.61,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 137.6,
+      "pcb_y_excellon_mm": -98.89,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 137.6,
+      "PTH_y_mm": -98.89,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 138.8,
+      "pcb_y_excellon_mm": -100.61,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 138.8,
+      "PTH_y_mm": -100.61,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 138.8,
+      "pcb_y_excellon_mm": -98.89,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 138.8,
+      "PTH_y_mm": -98.89,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 141.1,
+      "pcb_y_excellon_mm": -101.55,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 141.1,
+      "PTH_y_mm": -101.55,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    },
+    {
+      "ref": "J1J2_LAUNCH",
+      "pcb_x_mm": 141.1,
+      "pcb_y_excellon_mm": -97.95,
+      "drill_diameter_mm": 0.25,
+      "PTH_x_mm": 141.1,
+      "PTH_y_mm": -97.95,
+      "PTH_diameter_mm": 0.25,
+      "xy_error_mm": 0.0
+    }
+  ],
+  "maximum_xy_error_mm": 0.0,
+  "maximum_diameter_difference_mm": 0.0
+}

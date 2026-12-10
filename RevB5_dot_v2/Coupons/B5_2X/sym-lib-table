@@ -1,0 +1,2 @@
+(sym_lib_table (version 7)
+  (lib (name "RevA")(type "KiCad")(uri "${KIPRJMOD}/../../KiCad/RevA.kicad_sym")(options "")(descr "Locked main-board library")))

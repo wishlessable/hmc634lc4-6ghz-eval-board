@@ -1,0 +1,3 @@
+Rev B5 engineering-review data only. DO NOT FABRICATE / DO NOT ORDER.
+PCB/manufacturing data are complete and cross-checked, but designated native Windows and MATLAB verification has not been signed off.
+This folder does not authorize first power-on with the amplifier fitted.

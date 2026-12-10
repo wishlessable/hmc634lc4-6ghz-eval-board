@@ -1,0 +1,23 @@
+{
+  "board_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+  "thru_pcb_sha256": "239b07be5e2504c2fe7e6242c68dd505d2c0e4f2228e95c2ff300b476bf0fdee",
+  "thru_zip_sha256": "b48eb232a25e89f44362de8b403523cf0f38a2e0928982a8228e25035133606d",
+  "thru_zip_matches": true,
+  "profile_bytes_equal_to_tagged_B4": {
+    "MainBoard_launch_profile.csv": true,
+    "MainBoard_maskstep_profile.csv": true,
+    "MainBoard_u1_taper_profile.csv": true,
+    "THRU_SingleEnd_W18_profile.csv": true,
+    "THRU_SingleEnd_W18_maskstep_profile.csv": true
+  },
+  "main_vs_thru_bare_10um_grid_max_mm": 7.999999999674934e-07,
+  "main_vs_thru_step_10um_grid_max_mm": 9.569552066879261e-07,
+  "main_vs_thru_bare_all_segments_max_mm": 9.999999999732445e-07,
+  "main_vs_thru_step_all_segments_max_mm": 9.758959999550676e-07,
+  "main_vs_thru_l2_mismatch_count": 0,
+  "published_B4_6GHz_pass_count": 9,
+  "published_B4_6GHz_worst_dB": -20.0391414848228,
+  "published_table_is_not_a_B5_MATLAB_run": true,
+  "historical_grid_geometry_gate": true,
+  "continuous_geometry_gate": true
+}

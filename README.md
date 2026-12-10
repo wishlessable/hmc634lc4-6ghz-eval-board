@@ -36,3 +36,7 @@
 ## 开源许可
 
 原创硬件设计和制造资料采用 **CERN-OHL-P-2.0**。原创脚本、说明文档及仿真结果采用 **MIT**。KiCad 标准库元素的许可和适用范围见[许可说明](LICENSE)。
+
+## Rev B5 snapshot
+
+See [Rev B5 design, verification and bare-board pilot files](RevB5/README.md). The existing root-level design and Rev B4 history are unchanged.

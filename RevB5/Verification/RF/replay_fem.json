@@ -1,0 +1,11 @@
+{
+  "tool": "SciPy sparse independent FEM, not required MATLAB execution",
+  "worst_6GHz_S11_dB": -20.039141484822913,
+  "pass_6GHz_count": 9,
+  "max_abs_delta_vs_published_9_S11_dB": 2.5224267119483557e-13,
+  "thru_nominal_6GHz_S11_dB": -34.788889995857,
+  "thru_nominal_6GHz_S21_dB": -1.0963627401335587,
+  "thru_worst_81_6GHz_S11_dB": -15.889481047129221,
+  "thru_pass_81_6GHz_count": 70,
+  "board_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8"
+}

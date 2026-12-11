@@ -26,12 +26,15 @@ def axis(breaks):
     return np.array(vec)
 
 @lru_cache(maxsize=None)
-def cross(width,gap,h,dk,df):
+def cross(width,gap,h,dk,df,*,mask_er=3.8,mask_top_mm=.01524,mask_gap_mm=.03048):
+    """2D 静电模型，阻焊厚度分别取铜面上方、间隙内的值（mm）。"""
+    if mask_er < 1 or not 0 < mask_top_mm < gap/2 or not 0 < mask_gap_mm < .30:
+        raise ValueError("阻焊参数超出网格几何范围")
     half=width/2
     side=half+gap
-    t,mt,ms,etch=.04064,.01524,.03048,.01778
+    t,mt,ms,etch=.04064,mask_top_mm,mask_gap_mm,.01778
     x=axis([0,half,half+mt,side-mt,side,side+.30,4])
-    y=axis([0,h,h+ms,h+t,h+t+mt,h+.30,4])
+    y=axis(sorted({0,h,h+ms,h+t,h+t+mt,h+.30,4}))
     xr,yr=np.meshgrid(x,y)
     offset=np.interp(x,[0,half,side,side+.30,4],[0,-etch/2,etch/2,0,0])
     vx=((xr+offset*np.clip((yr-h)/t,0,1))*1e-3).ravel(order='F')
@@ -73,7 +76,7 @@ def cross(width,gap,h,dk,df):
     inductance=1/(C0**2*vacuum)
     er=np.where(substrate,dk,1.)
     bare,pc,_=solve(er)
-    covered,pcm,_=solve(np.where(mask,3.8,er))
+    covered,pcm,_=solve(np.where(mask,mask_er,er))
     return ((inductance,bare,cf,pc[substrate].sum()*df/bare),
             (inductance,covered,cf,(pcm[substrate].sum()*df+pcm[mask].sum()*.030)/covered))
 

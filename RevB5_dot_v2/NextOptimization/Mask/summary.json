@@ -1,0 +1,62 @@
+{
+  "模型": "局部无损准TEM截面；未采集实测数据",
+  "几何": {
+    "profile_end_mm": 18.637,
+    "B_mm": 18.6378,
+    "profile_end_W_mm": 0.2541216,
+    "B_profile_W_mm": 0.25406757428696947,
+    "B_copper_W_mm": [
+      0.25406699999999205,
+      0.25406699999999205
+    ],
+    "RF_window_mm": 0.025000000000005684,
+    "long_inner_gap_mm": 5.0
+  },
+  "假设_重装相位包络_deg": 0.5,
+  "假设_重装复反射差幅度": 0.01,
+  "举例_W0.306_名义材料": [
+    {
+      "f_GHz": 6,
+      "opened_mm": 0.05,
+      "phase_bound_deg": 0.030382,
+      "S11_bound_dB": -65.718
+    },
+    {
+      "f_GHz": 6,
+      "opened_mm": 0.2,
+      "phase_bound_deg": 0.121527,
+      "S11_bound_dB": -53.677
+    },
+    {
+      "f_GHz": 8,
+      "opened_mm": 0.05,
+      "phase_bound_deg": 0.040509,
+      "S11_bound_dB": -63.219
+    },
+    {
+      "f_GHz": 8,
+      "opened_mm": 0.2,
+      "phase_bound_deg": 0.162036,
+      "S11_bound_dB": -51.178
+    },
+    {
+      "f_GHz": 20,
+      "opened_mm": 0.05,
+      "phase_bound_deg": 0.101273,
+      "S11_bound_dB": -55.26
+    },
+    {
+      "f_GHz": 20,
+      "opened_mm": 0.2,
+      "phase_bound_deg": 0.40509,
+      "S11_bound_dB": -43.219
+    }
+  ],
+  "长件_WB_名义材料_8GHz_每窗0.2_相对原图": {
+    "phase_deg": 0.30205,
+    "deltaS11_mag": 0.00010468
+  },
+  "5至8GHz_通常处理最大相位上界相对原图_deg": 0.428113,
+  "5至8GHz_通常处理最大复反射差上界相对原图": 0.009204028,
+  "全部通常处理满足门槛": false
+}

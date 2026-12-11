@@ -10,8 +10,16 @@ import tempfile
 import unicodedata
 
 POLICY = Path(__file__).with_name("manifest_excludes.txt")
+PROJECTS = {
+    "KiCad": "HMC634LC4_6GHz_RevB5",
+    "Coupons/B5_2X": "B5_2X",
+    "Coupons/B5_VERIFY_LINE": "B5_VERIFY_LINE",
+}
 REQUIRED_RULES = {
-    "KiCad/*.kicad_prl",
+    *(folder + "/*.kicad_prl" for folder in PROJECTS),
+    *(folder + "/.history/" for folder in PROJECTS),
+    *(f"{folder}/~{project}.kicad_{ext}.lck"
+      for folder, project in PROJECTS.items() for ext in ("pro", "pcb", "sch")),
     "sim/evidence/raw/",
     "RevB5_波形01_断线棕断与POR.zip",
     "RevB5_波形02_强制芯片供电轨.zip",
@@ -37,12 +45,13 @@ def check_kind(path):
     return s.st_mode
 
 
-def safe_name(rel):
+def safe_name(rel, allowed_git_path=None):
     # The same manifest must represent the same files under Windows and POSIX.
-    for part in rel.split("/"):
+    parts = rel.split("/")
+    for i, part in enumerate(parts):
         if (not part or part in {".", ".."} or part.endswith((" ", ".")) or
                 any(ord(c) < 32 or c in '<>:"\\|?*' for c in part) or
-                part.casefold() == ".git" or
+                (part.casefold() == ".git" and "/".join(parts[:i+1]) != allowed_git_path) or
                 re.fullmatch(r"(?i)(CON|PRN|AUX|NUL|COM[1-9¹²³]|LPT[1-9¹²³])(?:\..*)?", part)):
             raise ValueError("unsafe/nonportable relative path: " + repr(rel))
 
@@ -59,8 +68,8 @@ def excluded_file(rel, rules):
         return True
     if "sim/evidence/raw/" in rules and rel.startswith("sim/evidence/raw/"):
         return True
-    return ("KiCad/*.kicad_prl" in rules and rel.count("/") == 1
-            and rel.startswith("KiCad/") and rel.endswith(".kicad_prl"))
+    folder, _, name = rel.rpartition("/")
+    return name.endswith(".kicad_prl") and folder + "/*.kicad_prl" in rules
 
 
 def file_hash(path):
@@ -73,20 +82,25 @@ def file_hash(path):
 
 def inventory(root, rules):
     rows, names = {}, set()
-    def walk(d):
+    def walk(d, history=None):
         for path in d.iterdir():
             rel = path.relative_to(root).as_posix()
-            safe_name(rel)
+            safe_name(rel, history + "/.git" if history else None)
             unique_name(rel, names)
             mode = check_kind(path)
             if stat.S_ISDIR(mode):
+                if path.name == ".history":
+                    if rel + "/" not in rules:
+                        raise ValueError("unexpected local history outside exclusions: " + rel)
+                    walk(path, rel)
+                    continue
                 if rel == INDEX or rel in rules or path.name == "__pycache__":
                     raise ValueError("unexpected directory: " + rel)
-                walk(path)
+                walk(path, history)
                 continue
-            if rel == INDEX or excluded_file(rel, rules):
+            if history or rel == INDEX or excluded_file(rel, rules):
                 continue
-            if path.name.endswith((".lck", ".pyc", ".kicad_prl")):
+            if path.name in (".history", "fp-info-cache") or path.name.endswith((".lck", ".pyc", ".kicad_prl")):
                 raise ValueError("unexpected temporary/local file outside exclusions: " + rel)
             rows[rel] = file_hash(path)
     walk(root)

@@ -27,7 +27,7 @@ class Verify(unittest.TestCase):
             with self.assertRaises(ValueError):st.read_s2p(self.s)
     def cli(self,band,gap):
         self.s.write_text('# GHz S RI R 50\n5 0 0 2 0 .1 0 0 0\n6 0 0 2 0 .1 0 0 0\n7 0 0 2 0 .1 0 0 0\n')
-        out=self.base/'out';subprocess.run([sys.executable,str(Path(st.__file__)),str(self.s),'--source','synthetic','--plane','matched synthetic','--bias','N/A','--band-ghz',*band,'--max-gap-ghz',gap,'--error','0','0','0','0','--out',str(out)],check=True,stdout=subprocess.DEVNULL)
+        out=self.base/'out';subprocess.run([sys.executable,'-B',str(Path(st.__file__)),str(self.s),'--source','synthetic','--plane','matched synthetic','--bias','N/A','--band-ghz',*band,'--max-gap-ghz',gap,'--error','0','0','0','0','--out',str(out)],check=True,stdout=subprocess.DEVNULL)
         return json.loads((out/'summary.json').read_text())
     def test_cli_no_extrapolation(self):self.assertFalse(self.cli(['5','20'],'1')['span_covers_request'])
     def test_cli_gap(self):self.assertEqual(self.cli(['5','7'],'.5')['grid_and_bounds_screen'],'INCOMPLETE_OR_NOT_PROVEN')

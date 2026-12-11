@@ -1,9 +1,26 @@
-*.kicad_prl
-*.lck
-*.kicad_pcb-bak
-*.kicad_sch-bak
-*-backups/
-fp-info-cache
+# 本机 Claude 权限设置
+.claude/settings.local.json
+
+# Python 缓存
 __pycache__/
-*.py[cod]
-*.asv
+*.pyc
+
+# 仿真重跑输出（默认写到 sim/evidence-rebuilt）
+evidence-rebuilt/
+
+# KiCad 本地临时文件
+/RevB5_dot_v2/KiCad/*.kicad_prl
+/RevB5_dot_v2/Coupons/B5_2X/*.kicad_prl
+/RevB5_dot_v2/Coupons/B5_VERIFY_LINE/*.kicad_prl
+/RevB5_dot_v2/KiCad/.history/
+/RevB5_dot_v2/Coupons/B5_2X/.history/
+/RevB5_dot_v2/Coupons/B5_VERIFY_LINE/.history/
+/RevB5_dot_v2/KiCad/~HMC634LC4_6GHz_RevB5.kicad_pro.lck
+/RevB5_dot_v2/KiCad/~HMC634LC4_6GHz_RevB5.kicad_pcb.lck
+/RevB5_dot_v2/KiCad/~HMC634LC4_6GHz_RevB5.kicad_sch.lck
+/RevB5_dot_v2/Coupons/B5_2X/~B5_2X.kicad_pro.lck
+/RevB5_dot_v2/Coupons/B5_2X/~B5_2X.kicad_pcb.lck
+/RevB5_dot_v2/Coupons/B5_2X/~B5_2X.kicad_sch.lck
+/RevB5_dot_v2/Coupons/B5_VERIFY_LINE/~B5_VERIFY_LINE.kicad_pro.lck
+/RevB5_dot_v2/Coupons/B5_VERIFY_LINE/~B5_VERIFY_LINE.kicad_pcb.lck
+/RevB5_dot_v2/Coupons/B5_VERIFY_LINE/~B5_VERIFY_LINE.kicad_sch.lck

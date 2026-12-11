@@ -1,4 +1,0 @@
-(version 1)
-(rule "Samtec compression contacts at routed board edge"
-  (condition "A.Type == 'Pad' && (A.memberOfFootprint('J1') || A.memberOfFootprint('J2'))")
-  (constraint edge_clearance (min -0.03mm)))

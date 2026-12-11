@@ -1,6 +1,20 @@
 # Paths relative to the engineering package root (not the Git repo root).
 # Exact names and narrowly scoped selectors only. No general globbing.
 KiCad/*.kicad_prl
+Coupons/B5_2X/*.kicad_prl
+Coupons/B5_VERIFY_LINE/*.kicad_prl
+KiCad/.history/
+Coupons/B5_2X/.history/
+Coupons/B5_VERIFY_LINE/.history/
+KiCad/~HMC634LC4_6GHz_RevB5.kicad_pro.lck
+KiCad/~HMC634LC4_6GHz_RevB5.kicad_pcb.lck
+KiCad/~HMC634LC4_6GHz_RevB5.kicad_sch.lck
+Coupons/B5_2X/~B5_2X.kicad_pro.lck
+Coupons/B5_2X/~B5_2X.kicad_pcb.lck
+Coupons/B5_2X/~B5_2X.kicad_sch.lck
+Coupons/B5_VERIFY_LINE/~B5_VERIFY_LINE.kicad_pro.lck
+Coupons/B5_VERIFY_LINE/~B5_VERIFY_LINE.kicad_pcb.lck
+Coupons/B5_VERIFY_LINE/~B5_VERIFY_LINE.kicad_sch.lck
 sim/evidence/raw/
 RevB5_波形01_断线棕断与POR.zip
 RevB5_波形02_强制芯片供电轨.zip

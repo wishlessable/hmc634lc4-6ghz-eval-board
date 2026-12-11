@@ -68,6 +68,41 @@ class ScopeCLI(unittest.TestCase):
         self.put("KiCad/sub/project.kicad_prl")
         self.run_cmd("--verify", good=False)
 
+    def test_coupon_local_files(self):
+        self.run_cmd()
+        before = self.index.read_bytes()
+        for name in ("B5_2X", "B5_VERIFY_LINE"):
+            self.put(f"Coupons/{name}/{name}.kicad_prl")
+            self.put(f"Coupons/{name}/.history/.git/HEAD")
+            self.put(f"Coupons/{name}/~{name}.kicad_pcb.lck")
+        self.run_cmd("--verify")
+        self.run_cmd()
+        self.assertEqual(self.index.read_bytes(), before)
+
+    def test_local_file_moved_outside_project(self):
+        self.run_cmd()
+        local = self.put("Coupons/B5_2X/B5_2X.kicad_prl")
+        self.run_cmd("--verify")
+        for other in ("Other", "Coupons/B5_2X/nested", "Coupons/B5_2X-copy"):
+            misplaced = self.put(other + "/" + local.name)
+            for args in ((), ("--verify",)):
+                error = self.run_cmd(*args, good=False).stderr
+                self.assertIn(b"outside exclusions: " + other.encode() + b"/", error)
+            misplaced.unlink()
+        for folder in ("Other/.history", "KiCad/sub/.history", "Coupons/B5_2X/nested/.history"):
+            local_history = self.put(folder + "/README.txt")
+            self.assertIn(b"outside exclusions", self.run_cmd(good=False).stderr)
+            local_history.unlink()
+            local_history.parent.rmdir()
+
+    def test_coupon_copper_change_with_local_files(self):
+        pcb = self.put("Coupons/B5_VERIFY_LINE/B5_VERIFY_LINE.kicad_pcb")
+        self.run_cmd()
+        self.put("Coupons/B5_VERIFY_LINE/B5_VERIFY_LINE.kicad_prl")
+        pcb.write_bytes(b"changed copper")
+        result = self.run_cmd("--verify", good=False)
+        self.assertIn(b"changed: Coupons/B5_VERIFY_LINE/B5_VERIFY_LINE.kicad_pcb", result.stderr)
+
     def test_corrupt_delete(self):
         self.run_cmd()
         orig = self.index.read_bytes()
@@ -106,8 +141,21 @@ class ScopeCLI(unittest.TestCase):
         link = self.root / "sim/evidence/raw/link"
         try:
             link.symlink_to(other)
-        except (OSError, NotImplementedError) as ex:
-            self.skipTest(f"this OS/account cannot create symlink: {ex}")
+        except OSError as ex:
+            if getattr(ex, "winerror", None) != 1314:
+                raise
+            # NTFS junctions exercise both reparse-point checks without SeCreateSymbolicLinkPrivilege.
+            import _winapi
+            directory = other.with_suffix(".dir")
+            directory.mkdir()
+            _winapi.CreateJunction(str(directory), str(link))
+            self.run_cmd("--verify", good=False)
+            link.rmdir()
+            self.index.unlink()
+            _winapi.CreateJunction(str(directory), str(self.index))
+            self.run_cmd(good=False)
+            self.index.rmdir()
+            return
         self.run_cmd("--verify", good=False)
         link.unlink()
         self.index.unlink()

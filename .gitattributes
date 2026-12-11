@@ -1,2 +1,2 @@
-# Preserve published checksums across checkouts.
+# 所有文件按原始字节保存，不做换行转换，保证 SHA256SUMS 在 Windows/Linux 上都成立
 * -text

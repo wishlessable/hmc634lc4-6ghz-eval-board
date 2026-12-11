@@ -5,7 +5,7 @@
 ## 已核实与未核实
 
 - [ADI 手册，第 1 页电气规格](https://www.analog.com/media/en/technical-documentation/data-sheets/hmc634.pdf)：25 °C、5 V、180 mA 下，**5–16 GHz** 典型增益 21 dB、输出 P1dB +22 dBm；**16–20 GHz** 分别为 20 dB、+20 dBm。它们是器件典型参数，不是整板保底规格、输入功率许可或稳定性指标。第 2–3 页的幅度图没有完整复数四参数，不能据曲线拼接 K、Δ 或 μ。
-- [ADI 器件页 → S-Parameters](https://www.analog.com/en/products/HMC634LC4.html) 有[原厂 ZIP](https://www.analog.com/media/en/simulation-models/s-parameters/HMC634LC4.zip)。本轮命令行获取该 ZIP 返回 HTTP 503，云浏览器也未能打开该下载，未取得可校验原件，故**芯片/原厂板 K、Δ、μ 一律未填**。勿拿 HMC634-DIE、HMC633 或被动 THRU 代替。拿到原件后先保留原 ZIP、SHA-256、文件名及头部声明：偏置、温度、频率范围、参考面、是否去嵌。缺失标“未知”，不自行标 180 mA、25 °C 或焊盘面。ADI 对[放大器 S 参数参考面的说明](https://ez.analog.com/rf/f/q-a/14881/about-the-device-s-parameters-files/136993)也提示勿默认已去嵌。即使拿到原件，也不能替代自制板实测。
+- 第三轮按用户选择跳过 ADI 原厂包，只交分析工具。HMC634LC4 的原厂数据覆盖范围、偏置、温度、参考面、许可和稳定性结果均待核实。日后取得可信原件时，保留原 ZIP 及 SHA-256、文件名、许可条款，逐份抄录头部对偏置、温度、频段和去嵌参考面的声明。未声明的字段填“未知”。[ADI 产品页](https://www.analog.com/en/products/HMC634LC4.html) · [原厂 ZIP 链接](https://www.analog.com/media/en/simulation-models/s-parameters/HMC634LC4.zip) · [ADI 对放大器 S 参数参考面的说明](https://ez.analog.com/rf/f/q-a/14881/about-the-device-s-parameters-files/136993)
 - 对仓库真实无源 `MainBoard_W18_SinglePort_ToU1.s2p` 做了负对照：301 点，5–8 GHz，向程序请求 5–20 GHz 时明确返回覆盖不足。其 K/μ 只属于这一段无源网络。[负对照记录](passive_fixture_negative_control.json)。没有对模型补点或外推。
 
 ## 将来测量：分三个闸门
@@ -18,14 +18,33 @@
 
 **如何设频谱检出限：** 先以相同衰减、RBW/VBW、检波和驻留建立背景与通路损耗；折算到板端的实际检出限随频率记录。预先约定疑线门槛，例如 DUT 开启后出现可重复窄线且较邻域和空载背景高 10 dB，先停机排查；此数是复核触发值，不是通用自激限值。对冷启动的短时现象另用峰值保持/零扫宽或实时仪器，扫频频谱仪可能漏报。测量链应 50 Ω 闭合，不用天线替代负载。逐温点在热负责人允许范围内进行；在 70 °C 审批前不带片测试。切换温点/负载或线缆等条件时，每次重新做 B，不能只保存一张 25 °C 曲线。板面与焊盘面两套结果分开，没校准掉的损耗/失配不得算入芯片性能。
 
+## 怎样判断夹具还缺哪段数据
+
+在固定偏置和温度、线性时不变小信号、器件内部稳定且两端口模型适用的前提下，若器件在全部相关频率严格满足 μ > 1，则它对任意无源源端和负载端阻抗均无条件稳定。独立接在输入端和输出端的无源夹具与端接仍给器件呈现无源阻抗。这个结论不覆盖绕过两端口的额外输入输出耦合、偏置环路或器件内部模式。有限离散样点即使全过也不能证明连续全频段稳定。
+
+若任一频点 μ 或 μ′ ≤ 1，说明无条件稳定未获证明，特定源/负载组合需要单独检查。先确定相关频段与参考面，再取得覆盖该段的输入、输出夹具复数 S 参数以及实际端接，计算器件端呈现的反射系数，并结合板级表征复核。现有 W18 夹具模型只覆盖 **5–8 GHz**。若目标是 5–20 GHz，8 GHz 以上至 20 GHz 的夹具响应缺失。对于 5 GHz 以下或 8 GHz 以上的问题点，不能外推这个夹具模型。
+
+摘要的 `fixture_model_available_GHz` 取自本地模型的实际首末频点。`mu_or_mu_prime_le_one_all_samples_GHz` 列举整份输入中 μ 或 μ′ 有限且 ≤ 1 的样点，`mu_or_mu_prime_le_one_outside_fixture_GHz` 列出其中超出夹具范围的频率。缺少本地模型时覆盖范围和带外列表记为 `null`。临界裕量、比值分母为零及其他判据另看逐点 `nominal_sample` 和请求频段内（含包围端点）的 `nominal_failure_frequencies_GHz`。相邻样点之间仍需证据。
+
 ## 数据处理与通过条件
 
-程序为 Python 3 标准库。输入：**带显式选项行的 Touchstone 1.x S2P，实数 50 Ω，RI/MA/DB**，排序 S11、S21、S12、S22；不支持含噪声块或 v2，须从仪器另存四参数全矩阵。例（实际偏置和温度请填实测）：
+程序仅需 Python 3 标准库。在本目录运行下列命令。输入为带 `#` 选项行、两端口均为实数 50 Ω 的完整复数 S 矩阵，支持 RI、MA、DB 与 Hz 至 GHz 四种单位。缺省项按 GHz、S、MA、R 50 解读，单独一个 `#` 使用全部缺省值。选项可换序，例如 `# S R 50 GHz RI`。1.1 文件可在行尾写 `R 50 50` 分别指定两个端口；2.x 的逐端定义使用 `[Reference]`。重复、冲突或未知选项及非 50 Ω 端口会报错。[IBIS Touchstone 2.1 规范，第 6–8 页](https://ibis.org/touchstone_ver2.1/touchstone_ver2_1.pdf)
+
+- Touchstone 1.x 按 S11、S21、S12、S22 顺序读取，允许在完整复数对之间换行。一个完整网络点之后，如果出现五列数据且其频率小于或等于最后一个网络点，就进入噪声区。后续每行必须是五个有限数，噪声频率严格递增。网络频率仍在递增的五列行须补齐另两个复数对。
+- Touchstone 2.0/2.1 支持单端双端口、Full 矩阵及两种明确声明的双端口数据顺序。按 `[Network Data]`、`[Noise Data]`、`[End]` 分区，核对声明的网络与噪声点数。未支持的关键字、非 50 Ω、残缺记录、区内频率倒序或非有限数均报错。噪声行只做结构校验。
 
 ```sh
-python -B -m unittest -v
+python -B -m unittest discover -v
 python -B stability.py board.s2p --source board --plane "J1/J2 connector mating planes" --bias "actual Vdd, Idd, Ta, base temperature" --band-ghz 5 20 --max-gap-ghz 0.01 --out results
 ```
+
+多个偏置文件可共用一次命令。下例中的文件名及偏置标签仅用于说明语法，实际标签应照录各文件头，温度或参考面未知就填“未知”。同一次调用的参考面、请求频带和误差参数共用，条件不同请分开运行。
+
+```sh
+python -B stability.py a.s2p b.s2p --source vendor --plane "未知" --bias "180 mA，温度未知" --bias "130 mA，温度未知" --band-ghz 5 20 --out results_two_bias
+```
+
+单文件在输出目录直接写 `metrics.csv` 和 `summary.json`。多文件按输入顺序分别写到 `01_a/`、`02_b/`，每份摘要保留文件名、输入散列、对应偏置、`touchstone_version`、`noise_block_skipped` 及 `noise_rows_skipped`。回归默认使用合成网络。只有显式设置 `HMC634LC4_VENDOR_ZIP` 为已持有的本地文件时才运行原厂数据测试，缺件时测试报告列明跳过原因。
 
 `metrics.csv` 保留输入每一点；`summary.json` 有 SHA、可测范围、所求频带、最长间隔、最差点和未证实点数。10 MHz 是示例采样限制，不是对窄带振荡的保证。脚本退出 0 仅表示输入和计算成功。没有测量不确定度时输出名义指标，但 `grid_and_bounds_screen` 不给带裕量通过；文件不能覆盖请求边界则始终不通过。不插值；若频段起止在样点之间，会连包围端点一起检查。
 

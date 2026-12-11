@@ -1,3 +1,0 @@
-Tagged B4 Git commit: cb654ad1ee4c6e78a47cb3de0443696651ebe9d0
-Tracked and untracked working tree status: clean
-Previous engineering package SHA-256: d114404e8696d0204796eff446d4461d04a2ade5aa1c3c631e9e3ff8e283c8c8

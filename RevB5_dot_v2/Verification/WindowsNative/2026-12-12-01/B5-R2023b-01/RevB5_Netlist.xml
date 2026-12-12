@@ -1,0 +1,3295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>RevB5_dot_v2/KiCad/HMC634LC4_6GHz_RevB5.kicad_sch</source>
+    <date>2026-12-11T23:47:27</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>HMC634LC4 6 GHz RF amplifier</title>
+        <company/>
+        <rev>B5</rev>
+        <date>2026-12-10</date>
+        <source>HMC634LC4_6GHz_RevB5.kicad_sch</source>
+        <comment number="1" value="Rev B5 / TLV1831/32 bias interlock / LM2776 gate clamp"/>
+        <comment number="2" value="Bench bias supply  /  RF output to 50 ohm load"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100 pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <datasheet>https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1555C1H101JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet">https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1555C1H101JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f045c20b-f4f5-55ed-b0c7-d53300180f6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100 pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <datasheet>https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1555C1H101JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet">https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1555C1H101JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>467172c5-07e6-50c4-8ae3-45049728f4be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100 pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <datasheet>https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1555C1H101JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet">https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1555C1H101JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40258a4f-c0c5-5050-abcd-63d3864a8d24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100 pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <datasheet>https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1555C1H101JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet">https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1555C1H101JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>219ea816-01c5-599e-9b28-46cd0cd41195</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100 pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <datasheet>https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1555C1H101JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet">https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&amp;partno=GRM1555C1H101JA01%23</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1555C1H101JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7e82192-11cc-53a3-83c9-62d90e512040</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>1 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2f61f8f-08e0-57df-925a-093531a15dd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>1 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7496d271-2e9f-579e-8544-eafbeb09023a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>1 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bac3c08-5dac-5387-be68-f8dd1f56b747</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>1 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f64f0493-6f56-5bd9-a63f-11c993cb131f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>1 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</datasheet>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H102JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM1885C1H102JA01D%22%5D&amp;partnumbers=%5B%22GRM1885C1H102JA01%22%5D&amp;rgearinfo=com</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H102JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c267c25d-59c6-5f8f-8518-1edc74cf2444</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>2.2 µF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</datasheet>
+      <description>2.2 uF 25V X7R 1206 MLCC (non-polarized)</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM31CR71E225KA88L</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</field>
+        <field name="Description">2.2 uF 25V X7R 1206 MLCC (non-polarized)</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM31CR71E225KA88L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>09d03eae-7471-5f06-a228-f26040b383dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>2.2 µF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</datasheet>
+      <description>2.2 uF 25V X7R 1206 MLCC (non-polarized)</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM31CR71E225KA88L</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</field>
+        <field name="Description">2.2 uF 25V X7R 1206 MLCC (non-polarized)</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM31CR71E225KA88L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45db72bc-9edd-59c0-b8f4-e9cdc0cdbe57</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>2.2 µF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</datasheet>
+      <description>2.2 uF 25V X7R 1206 MLCC (non-polarized)</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM31CR71E225KA88L</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</field>
+        <field name="Description">2.2 uF 25V X7R 1206 MLCC (non-polarized)</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM31CR71E225KA88L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0d94843-f7b8-5cc3-ad6a-fbad397ebf9a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>2.2 µF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</datasheet>
+      <description>2.2 uF 25V X7R 1206 MLCC (non-polarized)</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM31CR71E225KA88L</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</field>
+        <field name="Description">2.2 uF 25V X7R 1206 MLCC (non-polarized)</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM31CR71E225KA88L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>53bcd4f9-83cf-5cc2-9510-2b48eacf9ab1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>2.2 µF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</datasheet>
+      <description>2.2 uF 25V X7R 1206 MLCC (non-polarized)</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM31CR71E225KA88L</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</field>
+        <field name="Description">2.2 uF 25V X7R 1206 MLCC (non-polarized)</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM31CR71E225KA88L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f60c2ef-2e16-56ed-a159-2a7b1d5d72b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>100 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H104KA93-01.pdf</datasheet>
+      <description>100 nF 50V X7R 0603 MLCC U2 (TLV1832) decoupling</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H104KA93-01.pdf</field>
+        <field name="Description">100 nF 50V X7R 0603 MLCC U2 (TLV1832) decoupling</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6cdda7b8-ba2d-51c9-bb24-6794102cd742</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>22 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H223KA01-01.pdf</datasheet>
+      <description>22 nF 50V X7R enable filter</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H223KA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H223KA01-01.pdf</field>
+        <field name="Description">22 nF 50V X7R enable filter</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H223KA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f95c134-5a50-5a9d-a6ed-a08471bf611f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>100 pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM1885C1H101JA01-01.pdf</datasheet>
+      <description>100 pF 50V C0G 0603 OVP fast-slew feedforward cap across R10</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H101JA01D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM1885C1H101JA01-01.pdf</field>
+        <field name="Description">100 pF 50V C0G 0603 OVP fast-slew feedforward cap across R10</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H101JA01D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4ae19e3-12fc-52d5-8893-9231b861b4bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H104KA93-01.pdf</datasheet>
+      <description>100 nF 50V X7R 0603 MLCC U5 (LM358B) decoupling</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H104KA93-01.pdf</field>
+        <field name="Description">100 nF 50V X7R 0603 MLCC U5 (LM358B) decoupling</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f448526-ca14-5fe3-b94f-f14153dc9f90</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>1.0 uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71E105KA12-01.pdf</datasheet>
+      <description>1.0 uF 25V X7R 0603 MLCC U6 (LM2776) input bypass capacitor</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71E105KA12D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71E105KA12-01.pdf</field>
+        <field name="Description">1.0 uF 25V X7R 0603 MLCC U6 (LM2776) input bypass capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71E105KA12D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf8bd43f-74b2-5f5e-b68e-94e056ae48c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>1.0 uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71E105KA12-01.pdf</datasheet>
+      <description>1.0 uF 25V X7R 0603 MLCC U6 (LM2776) flying charge-pump capacitor (C1+ to C1-)</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71E105KA12D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71E105KA12-01.pdf</field>
+        <field name="Description">1.0 uF 25V X7R 0603 MLCC U6 (LM2776) flying charge-pump capacitor (C1+ to C1-)</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71E105KA12D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22ff2711-9350-5503-8daf-4796cac477ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>1.0 uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71E105KA12-01.pdf</datasheet>
+      <description>1.0 uF 25V X7R 0603 MLCC U6 (LM2776) negative output filter capacitor</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71E105KA12D</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71E105KA12-01.pdf</field>
+        <field name="Description">1.0 uF 25V X7R 0603 MLCC U6 (LM2776) negative output filter capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71E105KA12D"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61352aa2-d8e1-51f9-8439-4addb00f5550</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>2.2 uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</datasheet>
+      <description>2.2 uF 25V X7R 1206 MLCC VDD_BUS RC snubber capacitor (same MPN as C11-C15)</description>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM31CR71E225KA88L</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71E225KA88-01.pdf</field>
+        <field name="Description">2.2 uF 25V X7R 1206 MLCC VDD_BUS RC snubber capacitor (same MPN as C11-C15)</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM31CR71E225KA88L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4001c047-7d0e-5f8b-8405-081f80949735</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>100 nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H104KA93-01.pdf</datasheet>
+      <description>Local U7 100 nF X7R decoupling</description>
+      <fields>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H104KA93-01.pdf</field>
+        <field name="Description">Local U7 100 nF X7R decoupling</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3639413-d496-5960-af57-9f76b7c82da2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SMF5.0A</value>
+      <footprint>Diode_SMD:D_SOD-123F</footprint>
+      <datasheet>https://www.littelfuse.com/assetdocs/tvs-diodes-smf-datasheet?assetguid=7eb8a5b6-bdd0-4561-8f19-0c3cc6f9b2af</datasheet>
+      <description>5.0V 200W ESD/transient TVS only (Vbr&gt;=6.4V; active OVP is U2B at 5.250V)</description>
+      <fields>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="MPN">SMF5.0A</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123F</field>
+        <field name="Datasheet">https://www.littelfuse.com/assetdocs/tvs-diodes-smf-datasheet?assetguid=7eb8a5b6-bdd0-4561-8f19-0c3cc6f9b2af</field>
+        <field name="Description">5.0V 200W ESD/transient TVS only (Vbr&gt;=6.4V; active OVP is U2B at 5.250V)</field>
+      </fields>
+      <libsource lib="Diode" part="SMF5V0A" description="200W unidirectional Transil Transient Voltage Suppressor, 5Vrwm, SMF"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="MPN" value="SMF5.0A"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS voltage suppressor"/>
+      <property name="ki_fp_filters" value="D*SMF*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1dc6c511-190b-5749-93b5-57719b0b009b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>BAV116W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30233.pdf</datasheet>
+      <description>130V 215mA ultra-low-leakage diode (&lt;=5nA@25C, &lt;=80nA@125C, SOD-123) positive blocker</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAV116W-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30233.pdf</field>
+        <field name="Description">130V 215mA ultra-low-leakage diode (&lt;=5nA@25C, &lt;=80nA@125C, SOD-123) positive blocker</field>
+      </fields>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAV116W-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4285f0be-4b4f-58a7-80f5-09160d7ea663</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30097.pdf</datasheet>
+      <description>30V 200mA Schottky (SOD-323) clamps U5A.IN- &gt;= -0.15V when VDD=0V</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30097.pdf</field>
+        <field name="Description">30V 200mA Schottky (SOD-323) clamps U5A.IN- &gt;= -0.15V when VDD=0V</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b67d800-dc99-5366-8ad1-68efa1c6e91e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30097.pdf</datasheet>
+      <description>30V 200mA Schottky (SOD-323) fast Q2 gate pull-down bypass around Q4</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30097.pdf</field>
+        <field name="Description">30V 200mA Schottky (SOD-323) fast Q2 gate pull-down bypass around Q4</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03295ad5-d276-5bad-ab90-74b20101eb10</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30097.pdf</datasheet>
+      <description>30V 200mA Schottky (SOD-323) clamps VGG_MID &lt;= +0.36V during +5V fault</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30097.pdf</field>
+        <field name="Description">30V 200mA Schottky (SOD-323) clamps VGG_MID &lt;= +0.36V during +5V fault</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24f1bd26-1017-5dbb-8c0c-b94242a6e44e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30097.pdf</datasheet>
+      <description>30V 200mA Schottky (SOD-323) protects U7.IN- against negative voltage; verify unpowered clamp</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30097.pdf</field>
+        <field name="Description">30V 200mA Schottky (SOD-323) protects U7.IN- against negative voltage; verify unpowered clamp</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8846422-8eb8-5303-8e4a-41636bf60e9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30097.pdf</datasheet>
+      <description>30V 200mA Schottky (SOD-323) OR-ing diode powers U6 from VGG_IN during +5V fault before VDD</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30097.pdf</field>
+        <field name="Description">30V 200mA Schottky (SOD-323) OR-ing diode powers U6 from VGG_IN during +5V fault before VDD</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06b467e7-4a6c-56a4-94fe-2efb31ce6b27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>BAV116W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30233.pdf</datasheet>
+      <description>130V 215mA ultra-low-leakage diode (SOD-123) pulls TP3=-0.37V in fault, isolated in run</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAV116W-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30233.pdf</field>
+        <field name="Description">130V 215mA ultra-low-leakage diode (SOD-123) pulls TP3=-0.37V in fault, isolated in run</field>
+      </fields>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAV116W-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c47dc923-9324-5c2f-a9d0-fc1c36d70feb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30097.pdf</datasheet>
+      <description>30V 200mA Schottky (SOD-323) OR-ing diode powers U6 from VDD_BUS during fault</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30097.pdf</field>
+        <field name="Description">30V 200mA Schottky (SOD-323) OR-ing diode powers U6 from VDD_BUS during fault</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a8a2b89-6721-592b-8448-619495d0aebe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds30097.pdf</datasheet>
+      <description>OVP gate discharge; cathode at U2B output</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds30097.pdf</field>
+        <field name="Description">OVP gate discharge; cathode at U2B output</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a49d1e1-85a8-5fd2-973f-37a6473e5bce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/datasheet/download/BAT54WS.pdf</datasheet>
+      <description>Active-low bias interlock clamp, cathode at U2A output</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/datasheet/download/BAT54WS.pdf</field>
+        <field name="Description">Active-low bias interlock clamp, cathode at U2A output</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>455d748b-64ac-55a9-906a-bf0cfbfbd9ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D13">
+      <value>BAT54WS</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.diodes.com/datasheet/download/BAT54WS.pdf</datasheet>
+      <description>Gate-bias inhibit clamp, cathode to U7 OUT</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BAT54WS-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.diodes.com/datasheet/download/BAT54WS.pdf</field>
+        <field name="Description">Gate-bias inhibit clamp, cathode to U7 OUT</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BAT54WS-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>906423eb-a69c-532a-b495-6817a37fd851</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>2.92 mm K Jack</value>
+      <footprint>HMC634_RevA:Samtec_292-J-P-EP-ST-EL-01</footprint>
+      <datasheet>https://www.samtec.com/products/292-j-p-ep-st-el-01</datasheet>
+      <description>Samtec compression mount. PCB edge datum and mounting holes per Rev C drawing.</description>
+      <fields>
+        <field name="Manufacturer">Samtec</field>
+        <field name="MPN">292-J-P-EP-ST-EL-01</field>
+        <field name="Footprint">HMC634_RevA:Samtec_292-J-P-EP-ST-EL-01</field>
+        <field name="Datasheet">https://www.samtec.com/products/292-j-p-ep-st-el-01</field>
+        <field name="Description">Samtec compression mount. PCB edge datum and mounting holes per Rev C drawing.</field>
+      </fields>
+      <libsource lib="RevA" part="K_Jack_2p92" description=""/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="MPN" value="292-J-P-EP-ST-EL-01"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>534d8a24-3c38-5f65-b34f-44eb2f545fe7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>2.92 mm K Jack</value>
+      <footprint>HMC634_RevA:Samtec_292-J-P-EP-ST-EL-01</footprint>
+      <datasheet>https://www.samtec.com/products/292-j-p-ep-st-el-01</datasheet>
+      <description>Samtec compression mount. PCB edge datum and mounting holes per Rev C drawing.</description>
+      <fields>
+        <field name="Manufacturer">Samtec</field>
+        <field name="MPN">292-J-P-EP-ST-EL-01</field>
+        <field name="Footprint">HMC634_RevA:Samtec_292-J-P-EP-ST-EL-01</field>
+        <field name="Datasheet">https://www.samtec.com/products/292-j-p-ep-st-el-01</field>
+        <field name="Description">Samtec compression mount. PCB edge datum and mounting holes per Rev C drawing.</field>
+      </fields>
+      <libsource lib="RevA" part="K_Jack_2p92" description=""/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="MPN" value="292-J-P-EP-ST-EL-01"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a037d079-ca6c-5ab6-8f32-adf7837b6cc3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Bench DC In</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal</footprint>
+      <datasheet>https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-3-508-1715734</datasheet>
+      <description>3-pin 5.08mm screw terminal block for +5V, GND, VGG</description>
+      <fields>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="MPN">1715734</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-3-508-1715734</field>
+        <field name="Description">3-pin 5.08mm screw terminal block for +5V, GND, VGG</field>
+      </fields>
+      <libsource lib="RevA" part="Bench_Power_3" description=""/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="MPN" value="1715734"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36ddf698-f5e0-5cf3-abde-8e6c801b0e17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3407A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.aosmd.com/pdfs/datasheet/AO3407A.pdf</datasheet>
+      <description>P-MOSFET -30V -4.3A Vgs=+/-20V Rds&lt;78mohm reverse-polarity blocker</description>
+      <fields>
+        <field name="Manufacturer">Alpha &amp; Omega</field>
+        <field name="MPN">AO3407A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.aosmd.com/pdfs/datasheet/AO3407A.pdf</field>
+        <field name="Description">P-MOSFET -30V -4.3A Vgs=+/-20V Rds&lt;78mohm reverse-polarity blocker</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3401A" description="-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"/>
+      <property name="Manufacturer" value="Alpha &amp; Omega"/>
+      <property name="MPN" value="AO3407A"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="P-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b6c752d-2a71-569e-93b2-27d2fb0e5436</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>AO3407A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.aosmd.com/pdfs/datasheet/AO3407A.pdf</datasheet>
+      <description>P-MOSFET -30V -4.3A Vgs=+/-20V Rds&lt;78mohm high-side OVP/interlock switch</description>
+      <fields>
+        <field name="Manufacturer">Alpha &amp; Omega</field>
+        <field name="MPN">AO3407A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.aosmd.com/pdfs/datasheet/AO3407A.pdf</field>
+        <field name="Description">P-MOSFET -30V -4.3A Vgs=+/-20V Rds&lt;78mohm high-side OVP/interlock switch</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3401A" description="-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"/>
+      <property name="Manufacturer" value="Alpha &amp; Omega"/>
+      <property name="MPN" value="AO3407A"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="P-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a230856-f228-5fd5-85fc-0784932a28b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>2N7002</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf</datasheet>
+      <description>N-MOSFET 60V (SOT-23, zero BJT storage delay) pulls V_DRV low when EN_FAST is high</description>
+      <fields>
+        <field name="Manufacturer">onsemi</field>
+        <field name="MPN">2N7002LT1G</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf</field>
+        <field name="Description">N-MOSFET 60V (SOT-23, zero BJT storage delay) pulls V_DRV low when EN_FAST is high</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="2N7002" description="0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="MPN" value="2N7002LT1G"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel Switching MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b67c169-5102-5e3b-b806-f6b46e60e0d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>MMBT3904</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/mmbt3904lt1-d.pdf</datasheet>
+      <description>NPN emitter-follower active turn-off booster for Q2 gate (&lt;150ns turn-off)</description>
+      <fields>
+        <field name="Manufacturer">onsemi</field>
+        <field name="MPN">MMBT3904LT1G</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/mmbt3904lt1-d.pdf</field>
+        <field name="Description">NPN emitter-follower active turn-off booster for Q2 gate (&lt;150ns turn-off)</field>
+      </fields>
+      <libsource lib="Transistor_BJT" part="MMBT3904" description="0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="MPN" value="MMBT3904LT1G"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="NPN Transistor"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18aa18c2-3036-5fca-bd27-0347403458d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>2N7002</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf</datasheet>
+      <description>N-MOSFET 60V (SOT-23) driven by TP1/VDD_5V to switch Start(-1.84V) &lt;-&gt; Run(-0.36V)</description>
+      <fields>
+        <field name="Manufacturer">onsemi</field>
+        <field name="MPN">2N7002LT1G</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf</field>
+        <field name="Description">N-MOSFET 60V (SOT-23) driven by TP1/VDD_5V to switch Start(-1.84V) &lt;-&gt; Run(-0.36V)</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="2N7002" description="0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="MPN" value="2N7002LT1G"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel Switching MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5589c53-eafc-56a6-ab87-19b49902dce2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q6">
+      <value>2N7002</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf</datasheet>
+      <description>N-MOSFET 60V (SOT-23) pulls U6.EN=0V whenever TP1=+5V -&gt; zero switching noise in RF run</description>
+      <fields>
+        <field name="Manufacturer">onsemi</field>
+        <field name="MPN">2N7002LT1G</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf</field>
+        <field name="Description">N-MOSFET 60V (SOT-23) pulls U6.EN=0V whenever TP1=+5V -&gt; zero switching noise in RF run</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="2N7002" description="0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"/>
+      <property name="Manufacturer" value="onsemi"/>
+      <property name="MPN" value="2N7002LT1G"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel Switching MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47c96d81-87e9-57df-bcbc-19eea599f72a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>470 R</value>
+      <footprint>HMC634_RevA:R_CRCW1206HP_Reflow</footprint>
+      <datasheet>https://www.vishay.com/docs/20043/crcwhpe3.pdf</datasheet>
+      <description>470 ohm 1% high-power 1206/0.75 W P70; VGG input current limit</description>
+      <fields>
+        <field name="Manufacturer">Vishay</field>
+        <field name="MPN">CRCW1206470RFKEAHP</field>
+        <field name="Footprint">HMC634_RevA:R_CRCW1206HP_Reflow</field>
+        <field name="Datasheet">https://www.vishay.com/docs/20043/crcwhpe3.pdf</field>
+        <field name="Description">470 ohm 1% high-power 1206/0.75 W P70; VGG input current limit</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="MPN" value="CRCW1206470RFKEAHP"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6317dd03-ab1c-5c15-adcb-bd6273ca44cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>10 kohm 0.1W 1% 0603 TP3/VGG_ADJ bleed &amp; C15 hold-up resistor (tau~19ms)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">10 kohm 0.1W 1% 0603 TP3/VGG_ADJ bleed &amp; C15 hold-up resistor (tau~19ms)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3da3784e-d964-5c84-a309-97c4925f71ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>2.2 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>2.2 kohm 0.1W 1% 0603 fast Q4 base pull-up (11mW @ 5V, &lt;150ns Q2 off)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-072K2L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">2.2 kohm 0.1W 1% 0603 fast Q4 base pull-up (11mW @ 5V, &lt;150ns Q2 off)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-072K2L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9ee353f-87e4-51ff-adb9-149b15f5c63b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>10 kohm 0.1W 1% 0603 U4 negative clamp divider (REF to GND, -3.10V clamp)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">10 kohm 0.1W 1% 0603 U4 negative clamp divider (REF to GND, -3.10V clamp)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c493c8d2-66ce-5f61-ad4d-9af104bf5e81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>2.2 k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>2.2 kohm 0.125W 1% 0805 LM4040 bias (41mW @ +12V fault, 3x derated)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0805FR-072K2L</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">2.2 kohm 0.125W 1% 0805 LM4040 bias (41mW @ +12V fault, 3x derated)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0805FR-072K2L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86d596d3-681e-5471-80a8-3083bae87c5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>20.0 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</datasheet>
+      <description>20.0 kohm 0.1% 25ppm 0603 TP3 threshold top divider</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603BRD0720KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</field>
+        <field name="Description">20.0 kohm 0.1% 25ppm 0603 TP3 threshold top divider</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RT0603BRD0720KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e924f4b-383a-56fd-bc2a-209c57e523f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>56.0 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</datasheet>
+      <description>56.0 kohm 0.1% 25ppm 0603 startup pinch-off leg (V_TH_ARM=1.842V)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603BRD0756KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</field>
+        <field name="Description">56.0 kohm 0.1% 25ppm 0603 startup pinch-off leg (V_TH_ARM=1.842V)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RT0603BRD0756KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>702a7284-3a8b-5c59-84c1-f65f46c74341</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>100 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100 kohm 0.1W 1% 0603 U7 reference divider top (V_MID_REF=1.250V)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100 kohm 0.1W 1% 0603 U7 reference divider top (V_MID_REF=1.250V)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e74eec8-34c5-5f55-83e0-0655c43f30eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>100 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100 kohm 0.1W 1% 0603 U7 reference divider bottom</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100 kohm 0.1W 1% 0603 U7 reference divider bottom</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86366cc0-ed8b-5b1d-bb31-60ff305530e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>11.0 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L</datasheet>
+      <description>11 kohm 0.1 W 0.05% 10 ppm/deg C OVP divider top</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603WRB0711KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L</field>
+        <field name="Description">11 kohm 0.1 W 0.05% 10 ppm/deg C OVP divider top</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RT0603WRB0711KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98e577a3-baea-5fa8-90b9-46689db8a140</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10.0 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L</datasheet>
+      <description>10 kohm 0.1 W 0.05% 10 ppm/deg C OVP divider bottom</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603WRB0710KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L</field>
+        <field name="Description">10 kohm 0.1 W 0.05% 10 ppm/deg C OVP divider bottom</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6aea42c1-3c84-5f6f-89f3-fd528c24a7b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>200 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</datasheet>
+      <description>200 kohm 0.1% 25ppm 0603 TP3 inverter input resistor</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603BRD07200KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</field>
+        <field name="Description">200 kohm 0.1% 25ppm 0603 TP3 inverter input resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RT0603BRD07200KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1d5a59f-9e2c-528c-9bf0-9db392e5f061</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>200 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</datasheet>
+      <description>200 kohm 0.1% 25ppm 0603 TP3 inverter feedback resistor (G = -1.000)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603BRD07200KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_14.pdf</field>
+        <field name="Description">200 kohm 0.1% 25ppm 0603 TP3 inverter feedback resistor (G = -1.000)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RT0603BRD07200KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f7f3d36-e3a0-5d54-b76e-ce7bc0a9d361</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>43 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>43 kohm 0.1W 1% 0603 U4 negative clamp divider (REF to VGG_MID)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0743KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">43 kohm 0.1W 1% 0603 U4 negative clamp divider (REF to VGG_MID)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0743KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed8beeb9-6164-544c-b585-235ffaf973f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>22 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>22 kohm 1% enable feed from U2B only</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0722KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">22 kohm 1% enable feed from U2B only</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0722KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>308aafef-7408-5ceb-af2d-cf4bcade5613</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>100 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100 kohm 1% EN_START pull-down during comparator POR</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100 kohm 1% EN_START pull-down during comparator POR</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34a60d7c-3fd2-5c24-80f1-8f8f5296fd7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>47 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>47 kohm 0.1W 1% 0603 Q2 static gate-source bleed resistor (default OFF)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0747KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">47 kohm 0.1W 1% 0603 Q2 static gate-source bleed resistor (default OFF)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0747KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28bf6289-bdff-51d6-a76c-294eb6dcb240</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>3.6 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>3.6 kohm 0.1W 1% 0603 run-mode leg switched by Q5 (V_TH_RUN=0.362V)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-073K6L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">3.6 kohm 0.1W 1% 0603 run-mode leg switched by Q5 (V_TH_RUN=0.362V)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-073K6L"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0dd8c230-27b5-5d35-b6f8-279c3ba37352</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>20 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>20 kohm 0.1W 1% 0603 VGG_MID fast-disconnect pull-up to V_REF</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0720KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">20 kohm 0.1W 1% 0603 VGG_MID fast-disconnect pull-up to V_REF</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0720KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf534441-e81d-5ff0-b940-9ce726371311</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>30 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>30 kohm 0.1W 1% 0603 VGG_MID sense leg (trips at VGG_MID &gt; -0.625V)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0730KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">30 kohm 0.1W 1% 0603 VGG_MID sense leg (trips at VGG_MID &gt; -0.625V)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0730KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5ac7f1c-aed1-5626-9315-5a838db2562d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>1.0 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>1.0 kohm 0.1W 1% 0603 isolates C17 from D11 fast OVP discharge path</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">1.0 kohm 0.1W 1% 0603 isolates C17 from D11 fast OVP discharge path</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36a8d164-c4e4-5fd4-ae90-e33936192ef9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>1.0 k</value>
+      <footprint>HMC634_RevA:R_CRCW0805HP_Reflow</footprint>
+      <datasheet>https://www.vishay.com/docs/20043/crcwhpe3.pdf</datasheet>
+      <description>1.0 kohm 1% high-power 0805/0.50 W P70; U6 supply dropper</description>
+      <fields>
+        <field name="Manufacturer">Vishay</field>
+        <field name="MPN">CRCW08051K00FKEAHP</field>
+        <field name="Footprint">HMC634_RevA:R_CRCW0805HP_Reflow</field>
+        <field name="Datasheet">https://www.vishay.com/docs/20043/crcwhpe3.pdf</field>
+        <field name="Description">1.0 kohm 1% high-power 0805/0.50 W P70; U6 supply dropper</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="MPN" value="CRCW08051K00FKEAHP"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e09463e9-7178-5e2d-865b-cdf1853350f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>100 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100 kohm 0.1W 1% 0603 sets ~-39uA fault pull-down -&gt; TP3=-0.37V against R2=10k</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100 kohm 0.1W 1% 0603 sets ~-39uA fault pull-down -&gt; TP3=-0.37V against R2=10k</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88d13435-d2a4-53b1-bf02-4a5bb51d01c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>100 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100 kohm 0.1W 1% 0603 U6.EN pull-up (enables U6 only when Q6 is OFF / TP1=0V)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100 kohm 0.1W 1% 0603 U6.EN pull-up (enables U6 only when Q6 is OFF / TP1=0V)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c75a7f4a-48c9-5562-8eda-72ee1b2a3863</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>100 k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100 kohm 0.1W 1% 0603 V_NEG bleed resistor (returns V_NEG to 0V when U6 shuts down)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100 kohm 0.1W 1% 0603 V_NEG bleed resistor (returns V_NEG to 0V when U6 shuts down)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3750a528-45db-5bbc-872c-e03325a9985b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>1.0 R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>1.0 ohm 0.125W 1% 0805 VDD_BUS RC snubber resistor (damps 0.1-2uH wire snap-off)</description>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0805FR-071RL</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">1.0 ohm 0.125W 1% 0805 VDD_BUS RC snubber resistor (damps 0.1-2uH wire snap-off)</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0805FR-071RL"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20d87294-56fc-5d33-b2fb-867ad8631319</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>2.2 k</value>
+      <footprint>HMC634_RevA:R_ERJUP3_1608_0p25W</footprint>
+      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C337.pdf</datasheet>
+      <description>ARM_DRV pull-down; D12 inhibits enable while U2A is high impedance</description>
+      <fields>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="MPN">ERJUP3F2201V</field>
+        <field name="Footprint">HMC634_RevA:R_ERJUP3_1608_0p25W</field>
+        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C337.pdf</field>
+        <field name="Description">ARM_DRV pull-down; D12 inhibits enable while U2A is high impedance</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="MPN" value="ERJUP3F2201V"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d8433f2-f451-5087-b90f-e98692ba8ec3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>2.2 k</value>
+      <footprint>HMC634_RevA:R_ERJUP3_1608_0p25W</footprint>
+      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C337.pdf</datasheet>
+      <description>U7 output pull-down; 0.25 W at ≤70 deg C, custom lands</description>
+      <fields>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="MPN">ERJUP3F2201V</field>
+        <field name="Footprint">HMC634_RevA:R_ERJUP3_1608_0p25W</field>
+        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDP0000/AOA0000C337.pdf</field>
+        <field name="Description">U7 output pull-down; 0.25 W at ≤70 deg C, custom lands</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="MPN" value="ERJUP3F2201V"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fc2b337-e02d-57a5-ac8d-308434c3648b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>VDD_5V</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Test pad for protected VDD_5V rail (OVP acceptance point, &lt;=5.40V)</description>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Test pad for protected VDD_5V rail (OVP acceptance point, &lt;=5.40V)</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9363f09-31e0-5135-8d86-c610bf0c4ec7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Test pad for GND reference</description>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Test pad for GND reference</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5cda187f-0da0-52d4-b976-aed6c956966b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>VGG_ADJ</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>Test pad for U1.9 gate voltage VGG_ADJ (directly sensed by U5A/U2A, clamped &lt;0V in fault)</description>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Test pad for U1.9 gate voltage VGG_ADJ (directly sensed by U5A/U2A, clamped &lt;0V in fault)</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13499b16-2c26-5947-9b0a-e5a724e94171</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>HMC634LC4</value>
+      <footprint>HMC634_RevA:HMC634LC4_LC4_Eval115855</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/hmc634.pdf</datasheet>
+      <description>5-20 GHz GaAs driver. EP uses pad 25 in KiCad.</description>
+      <fields>
+        <field name="Manufacturer">Analog Devices</field>
+        <field name="MPN">HMC634LC4</field>
+        <field name="Footprint">HMC634_RevA:HMC634LC4_LC4_Eval115855</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/hmc634.pdf</field>
+        <field name="Description">5-20 GHz GaAs driver. EP uses pad 25 in KiCad.</field>
+      </fields>
+      <libsource lib="RevA" part="HMC634LC4" description=""/>
+      <property name="Manufacturer" value="Analog Devices"/>
+      <property name="MPN" value="HMC634LC4"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96f6a844-bf8c-5809-9f13-f7d37190b047</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="24"/>
+            <pin num="22"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="9"/>
+            <pin num="16"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="25"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="18"/>
+            <pin num="21"/>
+            <pin num="23"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TLV1832DGKR</value>
+      <footprint>Package_SO:VSSOP-8_3x3mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv1832.pdf</datasheet>
+      <description>Dual 40V push-pull comparator, high impedance during POR (DGK-8)</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">TLV1832DGKR</field>
+        <field name="Footprint">Package_SO:VSSOP-8_3x3mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv1832.pdf</field>
+        <field name="Description">Dual 40V push-pull comparator, high impedance during POR (DGK-8)</field>
+      </fields>
+      <libsource lib="RevA" part="TLV1832" description="40 V dual push-pull comparator with high-impedance power-on reset"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="TLV1832DGKR"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="dual comparator push-pull"/>
+      <property name="ki_fp_filters" value="SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* SOP*5.28x5.23mm*P1.27mm* VSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7d88af9-dea7-5f83-a487-b8185e5e6d4e 4e33c853-e95f-529f-bc44-5654e4fbc0de 2b9f7667-6d7c-5b36-b62c-38e8c347756c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="8"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>LM4040A25IDBZR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm4040-n.pdf</datasheet>
+      <description>2.500V +/-0.1% 100ppm/C precision shunt voltage reference (SOT-23-3 DBZ)</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">LM4040A25IDBZR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm4040-n.pdf</field>
+        <field name="Description">2.500V +/-0.1% 100ppm/C precision shunt voltage reference (SOT-23-3 DBZ)</field>
+      </fields>
+      <libsource lib="Reference_Voltage" part="LM4040DBZ-2.5" description="2.500V Precision Micropower Shunt Voltage Reference, SOT-23"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="LM4040A25IDBZR"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode device voltage reference shunt"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edf6ea74-9ffb-5999-8f5d-eb4d78985985</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TL431BIDBZR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tl431.pdf</datasheet>
+      <description>2.495V +/-0.5% precision shunt clamp (Zka&lt;0.5R, clamps VGG_MID at -3.10V)</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">TL431BIDBZR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tl431.pdf</field>
+        <field name="Description">2.495V +/-0.5% precision shunt clamp (Zka&lt;0.5R, clamps VGG_MID at -3.10V)</field>
+      </fields>
+      <libsource lib="Reference_Voltage" part="TL431DBZ" description="Shunt Regulator, SOT-23"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="TL431BIDBZR"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode device shunt regulator"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae69b1cf-69ac-5c81-95bf-4e70b70bba0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>LM358BDR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm358b.pdf</datasheet>
+      <description>Dual single-supply op-amp 3-36V (U5A TP3 inverter, U5B unused grounded follower)</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">LM358BDR</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm358b.pdf</field>
+        <field name="Description">Dual single-supply op-amp 3-36V (U5A TP3 inverter, U5B unused grounded follower)</field>
+      </fields>
+      <libsource lib="Amplifier_Operational" part="LM358" description="Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="LM358BDR"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="dual opamp"/>
+      <property name="ki_fp_filters" value="SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6c51eef-f556-5944-9ecd-bdc7cadab4bd abba3c7a-db80-51bd-a311-20256ba0b303 743f47ad-b3b0-5b32-b8a0-465c7965a627</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="8"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>LM2776DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm2776.pdf</datasheet>
+      <description>2.7-5.5V 2MHz low-noise switched-cap inverter (1uA shutdown during RF run, -4.6V in fault)</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">LM2776DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm2776.pdf</field>
+        <field name="Description">2.7-5.5V 2MHz low-noise switched-cap inverter (1uA shutdown during RF run, -4.6V in fault)</field>
+      </fields>
+      <libsource lib="Regulator_SwitchedCapacitor" part="LM2776" description="Switched capacitor inverter, inverts positive voltage +2.7 to +5.5V to negative, 200mA, SOT-23-6"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="LM2776DBVR"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="Switched capacitor inverter"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>131e822f-1ee9-5fba-b034-7ab78cafe863</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>TLV1831DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv1831.pdf</datasheet>
+      <description>40 V push-pull comparator; TI Table 4-1 DBV non-L pinout</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">TLV1831DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv1831.pdf</field>
+        <field name="Description">40 V push-pull comparator; TI Table 4-1 DBV non-L pinout</field>
+      </fields>
+      <libsource lib="RevA" part="TLV1831_B5" description="40 V push-pull comparator, DBV standard pinout"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="TLV1831DBVR"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ac3119a-aa18-5363-9434-b326661c7ecf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Z1">
+      <value>BZT52C4V7</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds18004.pdf</datasheet>
+      <description>4.7V 500mW Zener (SOD-123) clamps U6 VIN &lt;= 4.75V during +12V continuous fault</description>
+      <fields>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="MPN">BZT52C4V7-7-F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds18004.pdf</field>
+        <field name="Description">4.7V 500mW Zener (SOD-123) clamps U6 VIN &lt;= 4.75V during +12V continuous fault</field>
+      </fields>
+      <libsource lib="Device" part="D_Zener" description="Zener diode"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="MPN" value="BZT52C4V7-7-F"/>
+      <property name="Sheetname" value="HMC634LC4_6GHz_RevB5"/>
+      <property name="Sheetfile" value="HMC634LC4_6GHz_RevB5.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b05fff2d-ae42-5350-b002-92f461d9d556</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Amplifier_Operational" part="LM358">
+      <description>Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm2904-n.pdf</docs>
+      <footprints>
+        <fp>SOIC*3.9x4.9mm*P1.27mm*</fp>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>TO*99*</fp>
+        <fp>OnSemi*Micro8*</fp>
+        <fp>TSSOP*3x3mm*P0.65mm*</fp>
+        <fp>TSSOP*4.4x3mm*P0.65mm*</fp>
+        <fp>MSOP*3x3mm*P0.65mm*</fp>
+        <fp>SSOP*3.9x4.9mm*P0.635mm*</fp>
+        <fp>LFCSP*2x2mm*P0.5mm*</fp>
+        <fp>*SIP*</fp>
+        <fp>SOIC*5.3x6.2mm*P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM358</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/lm2904-n.pdf</field>
+        <field name="Description">Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="output"/>
+        <pin num="2" name="-" type="input"/>
+        <pin num="3" name="+" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="+" type="input"/>
+        <pin num="6" name="-" type="input"/>
+        <pin num="7" name="" type="output"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D">
+      <description>Diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Zener">
+      <description>Zener diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="SMF5V0A">
+      <description>200W unidirectional Transil Transient Voltage Suppressor, 5Vrwm, SMF</description>
+      <docs>https://www.vishay.com/doc?85881</docs>
+      <footprints>
+        <fp>D*SMF*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SMF5V0A</field>
+        <field name="Footprint">Diode_SMD:D_SMF</field>
+        <field name="Datasheet">https://www.vishay.com/doc?85881</field>
+        <field name="Description">200W unidirectional Transil Transient Voltage Suppressor, 5Vrwm, SMF</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Reference_Voltage" part="LM4040DBZ-2.5">
+      <description>2.500V Precision Micropower Shunt Voltage Reference, SOT-23</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm4040-n.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM4040DBZ-2.5</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/lm4040-n.pdf</field>
+        <field name="Description">2.500V Precision Micropower Shunt Voltage Reference, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+        <pin num="3" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="Reference_Voltage" part="TL431DBZ">
+      <description>Shunt Regulator, SOT-23</description>
+      <docs>http://www.ti.com/lit/ds/symlink/tl431.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TL431DBZ</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/tl431.pdf</field>
+        <field name="Description">Shunt Regulator, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="REF" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_SwitchedCapacitor" part="LM2776">
+      <description>Switched capacitor inverter, inverts positive voltage +2.7 to +5.5V to negative, 200mA, SOT-23-6</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm2776.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM2776</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/lm2776.pdf</field>
+        <field name="Description">Switched capacitor inverter, inverts positive voltage +2.7 to +5.5V to negative, 200mA, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VOUT" type="power_out"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="VIN" type="power_in"/>
+        <pin num="4" name="EN" type="input"/>
+        <pin num="5" name="C1+" type="passive"/>
+        <pin num="6" name="C1-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RevA" part="Bench_Power_3">
+      <docs>https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-3-508-1715734</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Bench DC In</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal</field>
+        <field name="Datasheet">https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-3-508-1715734</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="VGG" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RevA" part="HMC634LC4">
+      <docs>https://www.analog.com/media/en/technical-documentation/data-sheets/hmc634.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">HMC634LC4</field>
+        <field name="Footprint">HMC634_RevA:HMC634LC4_LC4_Eval115855</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/hmc634.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="RFIN" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="NC" type="passive"/>
+        <pin num="6" name="NC" type="passive"/>
+        <pin num="7" name="NC" type="passive"/>
+        <pin num="8" name="NC" type="passive"/>
+        <pin num="9" name="VGG" type="power_in"/>
+        <pin num="10" name="NC" type="passive"/>
+        <pin num="11" name="NC" type="passive"/>
+        <pin num="12" name="NC" type="passive"/>
+        <pin num="13" name="NC" type="passive"/>
+        <pin num="14" name="NC" type="passive"/>
+        <pin num="15" name="GND" type="power_in"/>
+        <pin num="16" name="RFOUT" type="output"/>
+        <pin num="17" name="GND" type="power_in"/>
+        <pin num="18" name="NC" type="passive"/>
+        <pin num="19" name="VDD4" type="power_in"/>
+        <pin num="20" name="VDD3" type="power_in"/>
+        <pin num="21" name="NC" type="passive"/>
+        <pin num="22" name="VDD2" type="power_in"/>
+        <pin num="23" name="NC" type="passive"/>
+        <pin num="24" name="VDD1" type="power_in"/>
+        <pin num="25" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="RevA" part="K_Jack_2p92">
+      <docs>https://www.samtec.com/products/292-j-p-ep-st-el-01</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">2.92 mm K Jack</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.samtec.com/products/292-j-p-ep-st-el-01</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RF" type="passive"/>
+        <pin num="2" name="Shield" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RevA" part="TLV1831_B5">
+      <description>40 V push-pull comparator, DBV standard pinout</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tlv1831.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV1831_B5</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv1831.pdf</field>
+        <field name="Description">40 V push-pull comparator, DBV standard pinout</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="output"/>
+        <pin num="2" name="V-" type="power_in"/>
+        <pin num="3" name="IN+" type="input"/>
+        <pin num="4" name="IN-" type="input"/>
+        <pin num="5" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="RevA" part="TLV1832">
+      <description>40 V dual push-pull comparator with high-impedance power-on reset</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tlv1832.pdf</docs>
+      <footprints>
+        <fp>SOIC*3.9x4.9mm*P1.27mm*</fp>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>SOP*5.28x5.23mm*P1.27mm*</fp>
+        <fp>VSSOP*3x3mm*P0.65mm*</fp>
+        <fp>TSSOP*4.4x3mm*P0.65mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV1832</field>
+        <field name="Footprint">Package_SO:VSSOP-8_3x3mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv1832.pdf</field>
+        <field name="Description">40 V dual push-pull comparator with high-impedance power-on reset</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="output"/>
+        <pin num="2" name="-" type="input"/>
+        <pin num="3" name="+" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="+" type="input"/>
+        <pin num="6" name="-" type="input"/>
+        <pin num="7" name="" type="output"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_BJT" part="MMBT3904">
+      <description>0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23</description>
+      <docs>https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">MMBT3904</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf</field>
+        <field name="Description">0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23</field>
+        <field name="Sim.Device">NPN</field>
+        <field name="Sim.Pins">1=B 2=E 3=C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="2N7002">
+      <description>0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23</description>
+      <docs>https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">2N7002</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF</field>
+        <field name="Description">0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="AO3401A">
+      <description>-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23</description>
+      <docs>http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO3401A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf</field>
+        <field name="Description">-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Amplifier_Operational">
+      <uri>${KICAD10_SYMBOL_DIR}/Amplifier_Operational.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Diode">
+      <uri>${KICAD10_SYMBOL_DIR}/Diode.kicad_sym</uri>
+    </library>
+    <library logical="Reference_Voltage">
+      <uri>${KICAD10_SYMBOL_DIR}/Reference_Voltage.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_SwitchedCapacitor">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_SwitchedCapacitor.kicad_sym</uri>
+    </library>
+    <library logical="RevA">
+      <uri>${KIPRJMOD}/RevA.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_BJT">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ARM_DRV" class="Default">
+      <node ref="D12" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+      <node ref="U2" pin="1" pintype="output"/>
+    </net>
+    <net code="2" name="/BIAS_DRV" class="Default">
+      <node ref="D13" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R29" pin="1" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="OUT_1" pintype="output"/>
+    </net>
+    <net code="3" name="/D9_K" class="Default">
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+    </net>
+    <net code="4" name="/EN_FAST" class="Default">
+      <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q3" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/EN_START" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/OVP_DRV" class="Default">
+      <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U2" pin="7" pintype="output"/>
+    </net>
+    <net code="7" name="/RF_IN" class="RF50">
+      <node ref="J1" pin="1" pinfunction="RF_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="RFIN_3" pintype="input"/>
+    </net>
+    <net code="8" name="/RF_OUT" class="RF50">
+      <node ref="J2" pin="1" pinfunction="RF_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="RFOUT_16" pintype="output"/>
+    </net>
+    <net code="9" name="/U4_REF" class="Default">
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="REF_2" pintype="passive"/>
+    </net>
+    <net code="10" name="/U5A_INM" class="Default">
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="-_2" pintype="input"/>
+    </net>
+    <net code="11" name="/U5B_FB" class="Default">
+      <node ref="U5" pin="6" pinfunction="-_6" pintype="input"/>
+      <node ref="U5" pin="7" pintype="output"/>
+    </net>
+    <net code="12" name="/U6_EN" class="Default">
+      <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="EN_4" pintype="input"/>
+    </net>
+    <net code="13" name="/VDD_5V" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q5" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="Q6" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="VDD4_19" pintype="power_in"/>
+      <node ref="U1" pin="20" pinfunction="VDD3_20" pintype="power_in"/>
+      <node ref="U1" pin="22" pinfunction="VDD2_22" pintype="power_in"/>
+      <node ref="U1" pin="24" pinfunction="VDD1_24" pintype="power_in"/>
+    </net>
+    <net code="14" name="/VDD_BUS" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="V+_8" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="V+_8" pintype="power_in"/>
+      <node ref="U7" pin="5" pinfunction="V+_5" pintype="power_in"/>
+    </net>
+    <net code="15" name="/VDD_IN" class="Default">
+      <node ref="J3" pin="1" pinfunction="VDD_1" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="16" name="/VDD_SNUB" class="Default">
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="/VGATE_Q2" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="Q4" pin="2" pinfunction="E_2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+    </net>
+    <net code="18" name="/VGG_ADJ" class="Default">
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="VGG_9" pintype="power_in"/>
+    </net>
+    <net code="19" name="/VGG_IN" class="Default">
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="VGG_3" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/VGG_MID" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="A_3" pintype="passive"/>
+    </net>
+    <net code="21" name="/V_CP_IN" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="VIN_3" pintype="power_in"/>
+      <node ref="Z1" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="22" name="/V_CP_RAW" class="Default">
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="/V_DRV" class="Default">
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q4" pin="1" pinfunction="B_1" pintype="input"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="24" name="/V_MID_REF" class="Default">
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="IN+_3" pintype="input"/>
+    </net>
+    <net code="25" name="/V_MSNS" class="Default">
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="U7" pin="4" pinfunction="IN-_4" pintype="input"/>
+    </net>
+    <net code="26" name="/V_NEG" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="VOUT_1" pintype="power_out"/>
+    </net>
+    <net code="27" name="/V_OVS" class="Default">
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="-_6" pintype="input"/>
+    </net>
+    <net code="28" name="/V_REF" class="Default">
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="+_5" pintype="input"/>
+      <node ref="U3" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="29" name="/V_TH" class="Default">
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="-_2" pintype="input"/>
+    </net>
+    <net code="30" name="/V_TP3_INV" class="Default">
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="+_3" pintype="input"/>
+      <node ref="U5" pin="1" pintype="output"/>
+    </net>
+    <net code="31" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Shield_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Shield_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="Q3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R27" pin="2" pintype="passive"/>
+      <node ref="R29" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="NC_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="NC_10" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="NC_11" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="NC_12" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="NC_13" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="NC_14" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="GND_15" pintype="power_in"/>
+      <node ref="U1" pin="17" pinfunction="GND_17" pintype="power_in"/>
+      <node ref="U1" pin="18" pinfunction="NC_18" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U1" pin="21" pinfunction="NC_21" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="NC_23" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="EP_25" pintype="power_in"/>
+      <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U1" pin="5" pinfunction="NC_5" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="NC_6" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="NC_7" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="NC_8" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="V-_4" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="+_3" pintype="input"/>
+      <node ref="U5" pin="4" pinfunction="V-_4" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="+_5" pintype="input"/>
+      <node ref="U6" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U7" pin="2" pinfunction="V-_2" pintype="power_in"/>
+      <node ref="Z1" pin="2" pinfunction="A_2" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(Q5-D)" class="Default">
+      <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(U6-C1+)" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="C1+_5" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(U6-C1-)" class="Default">
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="U6" pin="6" pinfunction="C1-_6" pintype="passive"/>
+    </net>
+    <net code="35" name="unconnected-(U3-NC-Pad3)" class="Default">
+      <node ref="U3" pin="3" pinfunction="NC_3" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

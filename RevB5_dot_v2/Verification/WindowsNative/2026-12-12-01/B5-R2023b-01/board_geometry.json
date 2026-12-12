@@ -1,0 +1,64 @@
+{
+  "board_mm": [
+    42.0,
+    40.0
+  ],
+  "nearest_H1_H4": {
+    "H1": {
+      "ref": "U4",
+      "mm": 3.3250000000000086
+    },
+    "H2": {
+      "ref": "Q4",
+      "mm": 3.0648867293155004
+    },
+    "H3": {
+      "ref": "Q3",
+      "mm": 3.175000000000017
+    },
+    "H4": {
+      "ref": "D7",
+      "mm": 2.975
+    }
+  },
+  "selected_H3_mm": {
+    "D12": 15.442055311209053,
+    "D13": 23.146588206249486,
+    "R27": 3.225846043724614,
+    "R29": 13.869747208927562,
+    "Q3": 3.175000000000017,
+    "U7": 10.529586680680577
+  },
+  "edge_clearance": {
+    "nonexcepted_courtyard": {
+      "ref": "R29",
+      "mm": 0.375
+    },
+    "nonexcepted_signal_pad": {
+      "ref": "R29.1",
+      "mm": 0.8050000000000068
+    },
+    "non_GND_via_ring": {
+      "ref": "122.850000,113.350000:/BIAS_DRV",
+      "mm": 0.4000000000000057
+    }
+  },
+  "edge_violations": {
+    "courtyards": {},
+    "signal_pads": {},
+    "non_ground_vias": {}
+  },
+  "J1_J2_courtyard_edge_mm": {
+    "J1": -11.875,
+    "J2": -11.875
+  },
+  "J1_J2_pad_layout_locked": {
+    "J1": true,
+    "J2": true
+  },
+  "courtyard_unavailable_refs": [],
+  "RF_non_ground_vias": [],
+  "B_Cu_non_via_tracks": 0,
+  "zero_bottom_components": true,
+  "pass_except_documented_H3_fastener_range": true
+}

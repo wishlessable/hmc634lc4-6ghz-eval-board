@@ -1,0 +1,202 @@
+Offline verification transcript. Local paths replaced with generic names.
+已核对 328 个文件的 SHA-256。
+
+<Python-bin>/python.exe -B RevB5_dot_v2\release\manifest.py RevB5_dot_v2 --verify
+SHA256SUMS: 248 files verified
+
+<Python-bin>/python.exe -B RevB5_dot_v2\release\manifest.py RevB5_dot_v2_打样目录 --verify
+SHA256SUMS: 11 files verified
+
+<Python-bin>/python.exe -B RevB5_dot_v2\NextOptimization\check_target_locks.py .
+OK RevB5_dot_v2/KiCad/HMC634LC4_6GHz_RevB5.kicad_pcb fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8
+OK RevB5_dot_v2/KiCad/HMC634LC4_6GHz_RevB5.kicad_sch b8b99a4b301ffc17d1538ab136c252fd0d3a9b5e7927b32073926c9c613ec64e
+OK RevB5_dot_v2_打样目录/01_主板Gerber/HMC634LC4_RevB5_Gerber.zip a460dba5c703b42c8a93aeb1e18df6945c3647b5bd9a53c80318834688e7e243
+OK RevB5_dot_v2/制造复核_禁止投板/HMC634LC4_RevB5_Gerber.zip b48963135756165c856b128be18960e82fa4d4b6f721dd050f80047ddc269cc4
+OK RevB5_dot_v2_打样目录/02_THRU_Gerber/THRU_RevB_Gerber.zip b48eb232a25e89f44362de8b403523cf0f38a2e0928982a8228e25035133606d
+
+<Python-bin>/python.exe -B RevB5_dot_v2\NextVerification\verify.py
+PASS: 5 locked baseline files match repository baseline 7a6e6c5
+=== thermal ===
+test_barrel (test_thermal.TestThermal) ... ok
+test_cli (test_thermal.TestThermal) ... ok
+test_gate (test_thermal.TestThermal) ... ok
+test_limits (test_thermal.TestThermal) ... ok
+test_scalar (test_thermal.TestThermal) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.285s
+
+OK
+=== deembedding ===
+test_active_asymmetric_deembedding (test_fixture_check.Checks) ... ok
+test_current_design (test_fixture_check.Checks) ... ok
+test_file_entrypoints_and_guards (test_fixture_check.Checks) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.143s
+
+OK
+=== wideband ===
+test_analytic_matched (test_stability.Verify) ... ok
+test_bad_grid_noise_reference (test_stability.Verify) ... ok
+test_cli_gap (test_stability.Verify) ... ok
+test_cli_good (test_stability.Verify) ... ok
+test_cli_no_extrapolation (test_stability.Verify) ... ok
+test_db_ma_and_units (test_stability.Verify) ... ok
+test_k_alone_false (test_stability.Verify) ... ok
+test_marginal (test_stability.Verify) ... ok
+test_uncertainty (test_stability.Verify) ... ok
+test_unilateral (test_stability.Verify) ... ok
+test_ambiguous_options_and_unsupported_references (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_bad_v1_network_or_noise (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_distinct_and_traceable_results_outside_fixture (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_five_column_wrapped_network_is_not_noise (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_invalid_second_file_and_missing_bias_fail_before_output (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_malformed_v2 (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_standard_defaults_reordering_and_equal_port_references (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_supplied_vendor_archive (test_touchstone_batch.TouchstoneAndBatch) ... skipped '未提供 HMC634LC4_VENDOR_ZIP 原厂数据；合成测试单独执行'
+test_v1_reset_preserves_all_four_complex_parameters (test_touchstone_batch.TouchstoneAndBatch) ... ok
+test_v2_skips_only_explicit_noise_and_normalizes_order (test_touchstone_batch.TouchstoneAndBatch) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.974s
+
+OK (skipped=1)
+=== tradeoffs ===
+test_active_data_is_not_a_passive_fixture (test_audit.AuditTests) ... ok
+test_duplicate_bom (test_audit.AuditTests) ... ok
+test_extra_input_device_demands_review (test_audit.AuditTests) ... ok
+test_ideal_lossless_fixture (test_audit.AuditTests) ... ok
+test_invalid_qty (test_audit.AuditTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+<Python-bin>/python.exe -B RevB5_dot_v2\release\test_manifest_scope.py
+test_corrupt_delete (__main__.ScopeCLI) ... ok
+test_coupon_copper_change_with_local_files (__main__.ScopeCLI) ... ok
+test_coupon_local_files (__main__.ScopeCLI) ... ok
+test_crlf_record_order (__main__.ScopeCLI) ... ok
+test_declared_excluded_file_is_not_silently_accepted (__main__.ScopeCLI) ... ok
+test_digest_uses_binary_bytes (__main__.ScopeCLI) ... ok
+test_exact_scope_and_repeatability (__main__.ScopeCLI) ... ok
+test_local_file_moved_outside_project (__main__.ScopeCLI) ... ok
+test_reject_broad_exclude (__main__.ScopeCLI) ... ok
+test_renamed_prl_is_not_ignored_outside_kicad (__main__.ScopeCLI) ... ok
+test_stale_lock_rejects_write_without_replacing_inventory (__main__.ScopeCLI) ... ok
+test_symlinks_including_excluded_tree_and_inventory (__main__.ScopeCLI) ... ok
+test_unlisted_and_similarly_named_are_not_ignored (__main__.ScopeCLI) ... ok
+test_unsafe_duplicates_or_malformed_inventory (__main__.ScopeCLI) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 5.963s
+
+OK
+
+<Python-bin>/python.exe -B RevC_study/test_study.py -v
+test_coverage_and_nonapproval (__main__.Screening) ... ok
+test_dielectric_effects (__main__.Screening) ... ok
+test_direction (__main__.Screening) ... ok
+test_reference (__main__.Screening) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.174s
+
+OK
+
+<Python-bin>/python.exe -B RevC_study/study.py --check
+thermal_sensitivity.csv 30 MODEL ONLY
+rf_material.csv 6 MODEL ONLY
+Ideal passive-case floor 70C x 0.90 W: 150.514 C; no release.
+
+<Python-bin>/python.exe -B RevB5_dot_v2\NextOptimization\Mask\test_mask_sensitivity.py -v
+test_archived_geometry (__main__.TestMask) ... ok
+test_nominal_fem_and_reviewer_examples (__main__.TestMask) ... ok
+test_phase_and_complex_reflection_bounds (__main__.TestMask) ... ok
+test_two_window_hold_witness (__main__.TestMask) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.142s
+
+OK
+
+<Python-bin>/python.exe -B RevB5_dot_v2\NextOptimization\Mechanical\test_round3_thermal.py -v
+test_force_symmetry_and_ritz_convergence (__main__.PlateDeflectionTests) ... ok
+test_linear_pressure_response (__main__.PlateDeflectionTests) ... ok
+test_baseline_and_thin_layer_reference_cases (__main__.ThermalNetworkTests) ... ok
+test_complete_factorial_cases (__main__.ThermalNetworkTests) ... ok
+test_tim_resistance_and_node_temperatures (__main__.ThermalNetworkTests) ... ok
+test_default_compression_extremes (__main__.ToleranceTests) ... ok
+test_excess_warp_and_boss_bottom_out (__main__.ToleranceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.180s
+
+OK
+
+<Python-bin>/python.exe -B RevB5_dot_v2\NextOptimization\Mechanical\round3_thermal.py --check
+128 thermal scenarios; tables and CSV verified
+
+<Python-bin>/python.exe -B -m unittest discover -s RevB5_dot_v2\bench -v
+test_cli (test_independent.Tests) ... ok
+test_equal (test_independent.Tests) ... ok
+test_exact50mV (test_independent.Tests) ... ok
+test_fast (test_independent.Tests) ... ok
+test_lerp (test_independent.Tests) ... ok
+test_missing_or_gap (test_independent.Tests) ... ok
+test_no_initial (test_independent.Tests) ... ok
+test_noncausal (test_independent.Tests) ... ok
+test_rebound (test_independent.Tests) ... ok
+test_residual (test_independent.Tests) ... ok
+test_startup (test_independent.Tests) ... ok
+test_transient_lost_by_using_final (test_independent.Tests) ... ok
+test_truncate (test_independent.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.222s
+
+OK
+
+<KiCad-bin>/kicad-cli.exe pcb drc --schematic-parity --exit-code-violations --format json -o <temporary>/HMC634LC4_6GHz_RevB5-drc.json RevB5_dot_v2\KiCad\HMC634LC4_6GHz_RevB5.kicad_pcb
+发现 0 条违规项
+发现 0 个未连接的项目
+发现 0 个原理图一致性问题
+保存 DRC 报告到 <temporary>/HMC634LC4_6GHz_RevB5-drc.json
+
+<KiCad-bin>/kicad-cli.exe sch erc --exit-code-violations --format json -o <temporary>/HMC634LC4_6GHz_RevB5-erc.json RevB5_dot_v2\KiCad\HMC634LC4_6GHz_RevB5.kicad_sch
+发现 0 条违规项
+已将 ERC 报告保存到文件 <temporary>/HMC634LC4_6GHz_RevB5-erc.json
+
+<KiCad-bin>/kicad-cli.exe pcb drc --schematic-parity --exit-code-violations --format json -o <temporary>/B5_2X-drc.json RevB5_dot_v2\Coupons\B5_2X\B5_2X.kicad_pcb
+发现 0 条违规项
+发现 0 个未连接的项目
+发现 0 个原理图一致性问题
+保存 DRC 报告到 <temporary>/B5_2X-drc.json
+
+<KiCad-bin>/kicad-cli.exe sch erc --exit-code-violations --format json -o <temporary>/B5_2X-erc.json RevB5_dot_v2\Coupons\B5_2X\B5_2X.kicad_sch
+发现 0 条违规项
+已将 ERC 报告保存到文件 <temporary>/B5_2X-erc.json
+
+<KiCad-bin>/kicad-cli.exe pcb drc --schematic-parity --exit-code-violations --format json -o <temporary>/B5_VERIFY_LINE-drc.json RevB5_dot_v2\Coupons\B5_VERIFY_LINE\B5_VERIFY_LINE.kicad_pcb
+发现 0 条违规项
+发现 0 个未连接的项目
+发现 0 个原理图一致性问题
+保存 DRC 报告到 <temporary>/B5_VERIFY_LINE-drc.json
+
+<KiCad-bin>/kicad-cli.exe sch erc --exit-code-violations --format json -o <temporary>/B5_VERIFY_LINE-erc.json RevB5_dot_v2\Coupons\B5_VERIFY_LINE\B5_VERIFY_LINE.kicad_sch
+发现 0 条违规项
+已将 ERC 报告保存到文件 <temporary>/B5_VERIFY_LINE-erc.json
+
+<Python-bin>/python.exe -B RevB5_dot_v2\release\manifest.py RevB5_dot_v2 --verify
+SHA256SUMS: 248 files verified
+
+<KiCad-bin>/python.exe -B RevB5_dot_v2\NextOptimization\Mechanical\verify.py --pcb RevB5_dot_v2\KiCad\HMC634LC4_6GHz_RevB5.kicad_pcb
+PASS: locked PCB / all four mounting locations / launch PTH and J3 pins / U1 centre / interval and negative tests / P=IV
+
+<KiCad-bin>/python.exe -B RevB5_dot_v2\NextOptimization\Mask\check_coupon_cam.py <KiCad-bin>/kicad-cli.exe
+B5_2X: PCB + ZIP SHA-256 OK; 14/14 normalized CAM members identical
+B5_VERIFY_LINE: PCB + ZIP SHA-256 OK; 14/14 normalized CAM members identical
+
+第三轮工程复验通过。校准片仍暂停投板。

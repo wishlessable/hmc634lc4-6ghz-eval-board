@@ -1,0 +1,383 @@
+﻿group,case,actual,limit,verdict
+settled,T0_pinchoff,1.538769112130467e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_pinchoff,0.9135900633796072,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+pump_disabled,T0_pinchoff,9.551036280143363e-05,"EN<0.4V, rounds to 0.00 V and TP1 within 0.1V supply",PASS
+settled,T0_run_nom,1.092459456231154e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_run_nom,0.9407686414313751,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+pump_disabled,T0_run_nom,9.551035220324592e-05,"EN<0.4V, rounds to 0.00 V and TP1 within 0.1V supply",PASS
+settled,T0_control100k150k,3.197442310920451e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_control100k150k,1.0009460732154507,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_supply_plus12,2.842170943040401e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_supply_plus12,4.167409497343974,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_supply_plus12_100k,0.19911983633400276,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T0_supply_plus12_100k,4.167366726125249,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_supply_minus12,1.4943745059309288e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_supply_minus12,-7.37299937357723e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_supply_minus12,-0.22008087780640698,>= -0.300 V,PASS
+settled,T0_gate_plus5,7.93809462606987e-15,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_gate_plus5,1.0477020727256583,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_gate_plus5,-0.34676462601246805,"[-3,0] V",PASS
+fault_steady_TP1,T0_gate_plus5,1.4330620370483445e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_gate_plus5_100k,0.19105776570630195,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T0_gate_plus5_100k,1.0476919740920998,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_gate_plus5_100k,-0.3467275762694565,"[-3,0] V",PASS
+fault_steady_TP1,T0_gate_plus5_100k,1.3405648073333252,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",INFO_100K
+settled,T0_gate_minus10,2.930988785010413e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_gate_minus10,0.9041935634672724,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_gate_minus10,-2.46264500834725,>=-2.900 V,PASS
+settled,T0_gate_open_1s,1.687538997430238e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_gate_open_1s,1.0446813385641822,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_gate_open_1s,-0.34608733279433657,"[-3,0] V",PASS
+fault_steady_TP1,T0_gate_open_1s,1.4330590217063435e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_gate_open_1s_100k,0.19110804418375982,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T0_gate_open_1s_100k,1.0446712667984288,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_gate_open_1s_100k,-0.34604979171144373,"[-3,0] V",PASS
+fault_steady_TP1,T0_gate_open_1s_100k,1.3404569477597204,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",INFO_100K
+settled,T0_poweroff_preset_-2v8,1.494340553007123e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_poweroff_preset_-2v8,-7.372946782995601e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_poweroff_preset_-2v8,-0.22008087484863517,>= -0.300 V,PASS
+settled,T0_poweroff_preset_-10,1.3945842130824726e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_poweroff_preset_-10,-7.988492381700088e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_poweroff_preset_-10,-0.22464926591519763,>= -0.300 V,PASS
+TP3_negative_miswire,T0_poweroff_preset_-10,-2.4627559769613985,>=-2.900 V,PASS
+settled,T0_poweroff_plus5,3.039748114605824e-07,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_poweroff_plus5,2.4560951552730567e-10,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+fault_steady_TP3,T0_poweroff_plus5,-0.3508127006604038,"[-3,0] V",PASS
+fault_steady_TP1,T0_poweroff_plus5,2.1684208165755034e-06,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_gate_minus10_refguard,1.687538997430238e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_gate_minus10_refguard,0.8128317345657923,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_gate_minus10_refguard,-2.462696476495124,>=-2.900 V,PASS
+settled,T0_poweroff_clamp_guard_-2.8,1.52694675706333e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_poweroff_clamp_guard_-2.8,-7.2248792641919565e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_poweroff_clamp_guard_-2.8,-0.22043314623153237,>= -0.300 V,PASS
+settled,T0_poweroff_clamp_guard_-10,1.4144426317974634e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_poweroff_clamp_guard_-10,-7.89611386394157e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_poweroff_clamp_guard_-10,-0.22552834034783326,>= -0.300 V,PASS
+TP3_negative_miswire,T0_poweroff_clamp_guard_-10,-2.5219704230161564,>=-2.900 V,PASS
+settled,T0_R22_zener_min_4v4,1.1901590823981678e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_R22_zener_min_4v4,4.167410832146998,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_gate_minus10_refguard_dummy27,4.618527782440651e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_gate_minus10_refguard_dummy27,0.800776117523952,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_gate_minus10_refguard_dummy27,-2.462696476582853,>=-2.900 V,PASS
+settled,T25_pinchoff,4.1744385725905886e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_pinchoff,0.9135541169864798,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+pump_disabled,T25_pinchoff,0.0001005169197715073,"EN<0.4V, rounds to 0.00 V and TP1 within 0.1V supply",PASS
+settled,T25_run_nom,6.161737786669619e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_run_nom,0.9407341144109422,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+pump_disabled,T25_run_nom,0.00010051690623491111,"EN<0.4V, rounds to 0.00 V and TP1 within 0.1V supply",PASS
+settled,T25_control100k150k,2.220446049250313e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_control100k150k,1.000873048460904,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T25_supply_plus12,5.906386491005833e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_supply_plus12,4.167376271611154,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T25_supply_plus12_100k,0.19917015902407287,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T25_supply_plus12_100k,4.167338975770102,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T25_supply_minus12,1.1968283795085743e-05,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_supply_minus12,-1.1642935559077767e-07,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T25_supply_minus12,-0.1735924404067371,>= -0.300 V,PASS
+settled,T25_gate_plus5,1.9539925233402755e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_gate_plus5,1.0469065558070443,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T25_gate_plus5,-0.35252274667128886,"[-3,0] V",PASS
+fault_steady_TP1,T25_gate_plus5,5.411612601721583e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T25_gate_plus5_100k,0.19100568150185593,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T25_gate_plus5_100k,1.0468977020301058,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T25_gate_plus5_100k,-0.3524918435790574,"[-3,0] V",PASS
+fault_steady_TP1,T25_gate_plus5_100k,1.3405518104780414,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",INFO_100K
+settled,T25_gate_minus10,4.39648317751562e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_gate_minus10,0.9041109506431222,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T25_gate_minus10,-2.5120817604513963,>=-2.900 V,PASS
+settled,T25_gate_open_1s,8.260059303211165e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_gate_open_1s,1.0436566392879285,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T25_gate_open_1s,-0.352042390536658,"[-3,0] V",PASS
+fault_steady_TP1,T25_gate_open_1s,5.411607563642669e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T25_gate_open_1s_100k,0.19098641465776334,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T25_gate_open_1s_100k,1.043647808744446,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T25_gate_open_1s_100k,-0.35201122402902424,"[-3,0] V",PASS
+fault_steady_TP1,T25_gate_open_1s_100k,1.3404456389723758,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",INFO_100K
+settled,T25_poweroff_preset_-2v8,1.19707149904974e-05,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_poweroff_preset_-2v8,-1.1642173257885545e-07,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T25_poweroff_preset_-2v8,-0.17359241085259933,>= -0.300 V,PASS
+settled,T25_poweroff_preset_-10,1.27852267585854e-05,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_poweroff_preset_-10,-1.2632882207767177e-07,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T25_poweroff_preset_-10,-0.1784326158789107,>= -0.300 V,PASS
+TP3_negative_miswire,T25_poweroff_preset_-10,-2.5121665362976264,>=-2.900 V,PASS
+settled,T25_poweroff_plus5,2.373314351957464e-07,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_poweroff_plus5,7.1805594985068465e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+fault_steady_TP3,T25_poweroff_plus5,-0.35478410925035775,"[-3,0] V",PASS
+fault_steady_TP1,T25_poweroff_plus5,3.062262680203862e-06,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T25_gate_minus10_refguard,1.3322676295501878e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_gate_minus10_refguard,0.8156964567803848,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T25_gate_minus10_refguard,-2.5121227872183383,>=-2.900 V,PASS
+settled,T25_poweroff_clamp_guard_-2.8,1.192319038118006e-05,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_poweroff_clamp_guard_-2.8,-1.1515783492803758e-07,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T25_poweroff_clamp_guard_-2.8,-0.17388904620923903,>= -0.300 V,PASS
+settled,T25_poweroff_clamp_guard_-10,1.2829896245791783e-05,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_poweroff_clamp_guard_-10,-1.260880564454142e-07,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T25_poweroff_clamp_guard_-10,-0.1792906789416038,>= -0.300 V,PASS
+TP3_negative_miswire,T25_poweroff_clamp_guard_-10,-2.571304582346466,>=-2.900 V,PASS
+settled,T25_R22_zener_min_4v4,4.973799150320701e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_R22_zener_min_4v4,4.1673785245867085,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T25_gate_minus10_refguard_dummy27,4.574118861455645e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T25_gate_minus10_refguard_dummy27,0.8033792752058654,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T25_gate_minus10_refguard_dummy27,-2.5121227873075562,>=-2.900 V,PASS
+settled,T70_pinchoff,1.2168044349891716e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_pinchoff,0.9109100096078987,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+pump_disabled,T70_pinchoff,0.00011002978690659124,"EN<0.4V, rounds to 0.00 V and TP1 within 0.1V supply",PASS
+settled,T70_run_nom,4.796163466380676e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_run_nom,0.9380906493715768,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+pump_disabled,T70_run_nom,0.00011002976811552072,"EN<0.4V, rounds to 0.00 V and TP1 within 0.1V supply",PASS
+settled,T70_control100k150k,2.220446049250313e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_control100k150k,0.998141664604224,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_supply_plus12,9.947598300641403e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_supply_plus12,4.1647364866909395,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_supply_plus12_100k,0.19913909647340877,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T70_supply_plus12_100k,4.164707069858899,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_supply_minus12,0.0001527312937315002,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_supply_minus12,-1.9288463773871475e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_supply_minus12,-0.09148579967081746,>= -0.300 V,PASS
+settled,T70_gate_plus5,4.385380947269368e-15,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_gate_plus5,1.042854084862422,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_gate_plus5,-0.36188636482149683,"[-3,0] V",PASS
+fault_steady_TP1,T70_gate_plus5,1.1400507187124365e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_gate_plus5_100k,0.19096117360116538,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T70_gate_plus5_100k,1.0428470185011394,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_gate_plus5_100k,-0.3618629447849067,"[-3,0] V",PASS
+fault_steady_TP1,T70_gate_plus5_100k,1.3399539087673553,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",INFO_100K
+settled,T70_gate_minus10,2.930988785010413e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_gate_minus10,0.9013699268422023,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_gate_minus10,-2.602136303842561,>=-2.900 V,PASS
+settled,T70_gate_open_1s,1.4210854715202004e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_gate_open_1s,1.0392791522008855,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_gate_open_1s,-0.36154167747525906,"[-3,0] V",PASS
+fault_steady_TP1,T70_gate_open_1s,1.1400507128958231e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_gate_open_1s_100k,0.19103001404454067,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",INFO_NOT_SETTLED
+reference,T70_gate_open_1s_100k,1.0392721048203548,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_gate_open_1s_100k,-0.3615181534314514,"[-3,0] V",PASS
+fault_steady_TP1,T70_gate_open_1s_100k,1.3398457875852456,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",INFO_100K
+settled,T70_poweroff_preset_-2v8,0.00015058445625418596,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_poweroff_preset_-2v8,-1.902745557066845e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_poweroff_preset_-2v8,-0.09147890476093046,>= -0.300 V,PASS
+settled,T70_poweroff_preset_-10,0.00015920864641641962,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_poweroff_preset_-10,-2.04644592189453e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_poweroff_preset_-10,-0.09647578734576963,>= -0.300 V,PASS
+TP3_negative_miswire,T70_poweroff_preset_-10,-2.6021688276388693,>=-2.900 V,PASS
+settled,T70_poweroff_plus5,1.4025871817213069e-05,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_poweroff_plus5,1.7574603870516869e-06,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+fault_steady_TP3,T70_poweroff_plus5,-0.36187979555950694,"[-3,0] V",PASS
+fault_steady_TP1,T70_poweroff_plus5,0.00028233764269151374,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_gate_minus10_refguard,1.5987211554602254e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_gate_minus10_refguard,0.8076595463845915,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_gate_minus10_refguard,-2.602196000437897,>=-2.900 V,PASS
+settled,T70_poweroff_clamp_guard_-2.8,0.0001510521498156443,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_poweroff_clamp_guard_-2.8,-1.909454513356393e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_poweroff_clamp_guard_-2.8,-0.09191932237063968,>= -0.300 V,PASS
+settled,T70_poweroff_clamp_guard_-10,0.00016063923234873722,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_poweroff_clamp_guard_-10,-2.069499935649651e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_poweroff_clamp_guard_-10,-0.0974938572566917,>= -0.300 V,PASS
+TP3_negative_miswire,T70_poweroff_clamp_guard_-10,-2.6612540120331976,>=-2.900 V,PASS
+settled,T70_R22_zener_min_4v4,7.815970093361102e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_R22_zener_min_4v4,4.164736222136861,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_gate_minus10_refguard_dummy27,9.592326932761353e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_gate_minus10_refguard_dummy27,0.7949568808655716,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_gate_minus10_refguard_dummy27,-2.6021960005302684,>=-2.900 V,PASS
+settled,T0_J_all_minus_12V,8.126832540256146e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_minus_12V,4.22478529521544,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_all_minus_reverse12,1.447772733115249e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_minus_reverse12,-7.571947836261788e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_J_all_minus_reverse12,-0.22039663179332944,>= -0.300 V,PASS
+settled,T0_J_all_minus_positive_gate,3.9690473130349346e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_minus_positive_gate,1.066189176454046,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_all_minus_positive_gate,-0.32596711140884876,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_all_minus_positive_gate,1.4330553527534863e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_all_minus_neg10,1.6786572132332367e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_minus_neg10,0.8404733297130165,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_J_all_minus_neg10,-2.462066912652121,>=-2.900 V,PASS
+settled,T0_J_all_minus_open,4.618527782440651e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_minus_open,1.0631176852250817,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_all_minus_open,-0.32584407339066057,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_all_minus_open,1.4330490252532577e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_all_minus_run,7.072120666862247e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_minus_run,0.9461820562639977,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_all_minus_pinch,1.3988810110276972e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_minus_pinch,0.9186630573552539,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_all_plus_12V,2.304822999121825e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_plus_12V,4.109837573716505,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_all_plus_reverse12,1.5452789758063634e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_plus_reverse12,-7.182300103779609e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_J_all_plus_reverse12,-0.2197691005674888,>= -0.300 V,PASS
+settled,T0_J_all_plus_positive_gate,3.375077994860476e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_plus_positive_gate,1.029165606103097,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_all_plus_positive_gate,-0.34883693077285644,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_all_plus_positive_gate,1.4330654891120628e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_all_plus_neg10,3.4638958368304884e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_plus_neg10,0.8071797639647854,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_J_all_plus_neg10,-2.463219326528875,>=-2.900 V,PASS
+settled,T0_J_all_plus_open,1.2434497875801753e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_plus_open,1.0261891914913837,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_all_plus_open,-0.3475639272233897,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_all_plus_open,1.4330581040816704e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_all_plus_run,1.616484723854228e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_plus_run,0.9103004770299536,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_all_plus_pinch,2.495781359357352e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_all_plus_pinch,0.8834621446820479,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_refdraw_12V,2.362554596402333e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_refdraw_12V,4.10681175245455,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_refdraw_reverse12,1.4574370708342332e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_refdraw_reverse12,-7.599172464521024e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_J_refdraw_reverse12,-0.22039811988340594,>= -0.300 V,PASS
+settled,T0_J_refdraw_positive_gate,1.2434497875801753e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_refdraw_positive_gate,1.0276873134123372,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_refdraw_positive_gate,-0.34928365119473703,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_refdraw_positive_gate,1.433062470685803e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_refdraw_neg10,2.930988785010413e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_refdraw_neg10,0.803393862097491,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_J_refdraw_neg10,-2.4620667978400492,>=-2.900 V,PASS
+settled,T0_J_refdraw_open,5.684341886080802e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_refdraw_open,1.0246275810968124,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_refdraw_open,-0.34801408258016586,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_refdraw_open,1.433060119451514e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_refdraw_run,7.083222897108499e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_refdraw_run,0.9074190084405114,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_refdraw_pinch,1.6120438317557273e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_refdraw_pinch,0.879899935653815,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_R5max_12V,7.283063041541027e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R5max_12V,4.226469282618523,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_R5max_reverse12,1.4580269136338364e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R5max_reverse12,-7.517144960428497e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_J_R5max_reverse12,-0.21977863686639493,>= -0.300 V,PASS
+settled,T0_J_R5max_positive_gate,1.915134717478395e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R5max_positive_gate,1.0670212067919143,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_R5max_positive_gate,-0.33308934790856354,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_R5max_positive_gate,1.4330581135133823e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_R5max_neg10,1.305622276959184e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R5max_neg10,0.8429713026171951,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_J_R5max_neg10,-2.4633218483606454,>=-2.900 V,PASS
+settled,T0_J_R5max_open,2.042810365310288e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R5max_open,1.063988950391183,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_R5max_open,-0.33296249329559463,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_R5max_open,1.4330495564789703e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_R5max_run,5.684341886080802e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R5max_run,0.9481070163383347,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_R5max_pinch,3.019806626980426e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R5max_pinch,0.9209617605129732,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_R22max_12V,4.1744385725905886e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R22max_12V,4.1081992281248345,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_R22max_reverse12,1.5345988583492787e-06,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R22max_reverse12,-7.234004411119099e-09,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T0_J_R22max_reverse12,-0.22038563060994518,>= -0.300 V,PASS
+settled,T0_J_R22max_positive_gate,2.7422508708241367e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R22max_positive_gate,1.0283333840734739,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_R22max_positive_gate,-0.3186803213347256,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_R22max_positive_gate,1.433057810149591e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_R22max_neg10,1.0125233984581428e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R22max_neg10,0.8046923118026373,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T0_J_R22max_neg10,-2.4619643831142612,>=-2.900 V,PASS
+settled,T0_J_R22max_open,5.662137425588298e-15,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R22max_open,1.0253122052837829,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T0_J_R22max_open,-0.31856034269672234,"[-3,0] V",PASS
+fault_steady_TP1,T0_J_R22max_open,1.4330507173513888e-10,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T0_J_R22max_run,9.85878045867139e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R22max_run,0.908367704229942,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T0_J_R22max_pinch,1.092459456231154e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T0_J_R22max_pinch,0.8811647677378611,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_all_minus_12V,2.042810365310288e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_minus_12V,4.233229884962426,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_all_minus_reverse12,2.945005350696306e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_minus_reverse12,-1.9384187423018948e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_J_all_minus_reverse12,-0.0919091548877486,>= -0.300 V,PASS
+settled,T70_J_all_minus_positive_gate,1.609823385706477e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_minus_positive_gate,1.0660182549862238,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_all_minus_positive_gate,-0.32685849443071024,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_all_minus_positive_gate,1.1400507086333421e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_all_minus_neg10,6.039613253960852e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_minus_neg10,0.8414391604600185,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_J_all_minus_neg10,-2.60135395122025,>=-2.900 V,PASS
+settled,T70_J_all_minus_open,2.298161660974074e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_minus_open,1.0623690300392103,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_all_minus_open,-0.3267528652811718,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_all_minus_open,1.140050695203873e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_all_minus_run,5.5289106626332796e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_minus_run,0.9475212998835821,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_all_minus_pinch,1.6342482922482304e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_minus_pinch,0.9199443569949527,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_all_plus_12V,2.842170943040401e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_plus_12V,4.096595325872514,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_all_plus_reverse12,6.488976023177884e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_plus_reverse12,-1.914902248676835e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_J_all_plus_reverse12,-0.09106765178218225,>= -0.300 V,PASS
+settled,T70_J_all_plus_positive_gate,8.881784197001252e-15,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_plus_positive_gate,1.0198442373919883,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_all_plus_positive_gate,-0.3732141095103639,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_all_plus_positive_gate,1.140050723419217e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_all_plus_neg10,4.796163466380676e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_plus_neg10,0.7993917602445509,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_J_all_plus_neg10,-2.602911924166685,>=-2.900 V,PASS
+settled,T70_J_all_plus_open,3.019806626980426e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_plus_open,1.016333030588643,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_all_plus_open,-0.3716018633786979,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_all_plus_open,1.1400507193366828e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_all_plus_run,1.432187701766452e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_plus_run,0.9024702111472749,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_all_plus_pinch,2.9043434324194095e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_all_plus_pinch,0.8756827665146959,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_refdraw_12V,2.48245868306185e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_refdraw_12V,4.093068274701989,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_refdraw_reverse12,5.328099073054204e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_refdraw_reverse12,-1.9371417477043185e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_J_refdraw_reverse12,-0.09190882071748185,>= -0.300 V,PASS
+settled,T70_J_refdraw_positive_gate,1.9539925233402755e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_refdraw_positive_gate,1.0180542387379612,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_refdraw_positive_gate,-0.3737221363737609,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_refdraw_positive_gate,1.1400507232055101e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_refdraw_neg10,5.684341886080802e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_refdraw_neg10,0.7949492354227757,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_J_refdraw_neg10,-2.601353780513049,>=-2.900 V,PASS
+settled,T70_J_refdraw_open,4.746203430272544e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_refdraw_open,1.0144278356714997,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_refdraw_open,-0.37211485356757035,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_refdraw_open,1.1400507185903187e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_refdraw_run,4.9960036108132044e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_refdraw_run,0.8990807568832245,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_refdraw_pinch,1.5143442055887135e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_refdraw_pinch,0.8715035147721862,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_R5max_12V,1.3500311979441904e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R5max_12V,4.2351509914430645,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_R5max_reverse12,8.762435221854048e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R5max_reverse12,-1.9215016230163424e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_J_R5max_reverse12,-0.0911150185560888,>= -0.300 V,PASS
+settled,T70_J_R5max_positive_gate,4.191091917959966e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R5max_positive_gate,1.0669907555686102,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_R5max_positive_gate,-0.33515817609768794,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_R5max_positive_gate,1.1400507090539782e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_R5max_neg10,9.281464485866309e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R5max_neg10,0.8443425536501109,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_J_R5max_neg10,-2.603030620542335,>=-2.900 V,PASS
+settled,T70_J_R5max_open,3.730349362740526e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R5max_open,1.0633964563071887,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_R5max_open,-0.33504954532505266,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_R5max_open,1.1400506962935083e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_R5max_run,7.605027718682322e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R5max_run,0.9497592609106885,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_R5max_pinch,1.5054624213917123e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R5max_pinch,0.922616463506212,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_R22max_12V,8.704148513061227e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R22max_12V,4.094727969733538,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_R22max_reverse12,1.9761969838327786e-13,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R22max_reverse12,-1.9314384985236167e-05,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,NOT_POWERED
+D7_poweroff_clamp,T70_J_R22max_reverse12,-0.09186038432175749,>= -0.300 V,PASS
+settled,T70_J_R22max_positive_gate,1.3766765505351941e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R22max_positive_gate,1.0188626549107354,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_R22max_positive_gate,-0.3184075416157125,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_R22max_positive_gate,1.1400507111093221e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_R22max_neg10,4.1300296516055823e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R22max_neg10,0.7964872151680576,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+TP3_negative_miswire,T70_J_R22max_neg10,-2.6012352429755756,>=-2.900 V,PASS
+settled,T70_J_R22max_open,5.5067062021407764e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R22max_open,1.015283292422244,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+fault_steady_TP3,T70_J_R22max_open,-0.3183046896670772,"[-3,0] V",PASS
+fault_steady_TP1,T70_J_R22max_open,1.1400506977103583e-07,"fault DC <50mV uses 27ohm; 100k is separate residual charge, not a Q2 turn-on",PASS
+settled,T70_J_R22max_run,4.2299497238218464e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R22max_run,0.9002065016986767,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+settled,T70_J_R22max_pinch,4.3520742565306136e-14,"max change TP1,TP3,V_MSNS,VDD_BUS last 10% of test < 1mV",PASS
+reference,T70_J_R22max_pinch,0.8729972832379259,Iu3_K>0.5 mA when VDD valid; intentionally unpowered excluded,PASS
+12V_full_voltage,R27,66.417600664176,<=100 mW; 250mW * 0.40. R low 1%+45*100ppm,PASS
+12V_full_voltage,R29,66.417600664176,<=100 mW; 250mW * 0.40. R low 1%+45*100ppm,PASS

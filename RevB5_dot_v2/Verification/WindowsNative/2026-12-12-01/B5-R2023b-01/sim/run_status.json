@@ -1,0 +1,102 @@
+{
+  "core": {
+    "code": 0,
+    "seconds": 52.19,
+    "classification": "RELEASE_GATE"
+  },
+  "normal": {
+    "code": 0,
+    "seconds": 48.22,
+    "classification": "RELEASE_GATE"
+  },
+  "warm": {
+    "code": 0,
+    "seconds": 119.41,
+    "classification": "RELEASE_GATE"
+  },
+  "cold": {
+    "code": 0,
+    "seconds": 208.03,
+    "classification": "RELEASE_GATE"
+  },
+  "asym": {
+    "code": 0,
+    "seconds": 229.69,
+    "classification": "RELEASE_GATE"
+  },
+  "warm_tight": {
+    "code": 0,
+    "seconds": 140.12,
+    "classification": "RELEASE_GATE"
+  },
+  "cold_tight": {
+    "code": 0,
+    "seconds": 222.05,
+    "classification": "RELEASE_GATE"
+  },
+  "asym_tight": {
+    "code": 0,
+    "seconds": 250.02,
+    "classification": "RELEASE_GATE"
+  },
+  "ripple_lowtrip": {
+    "code": 0,
+    "seconds": 42.08,
+    "classification": "RELEASE_GATE"
+  },
+  "grayzone": {
+    "code": 1,
+    "seconds": 20.12,
+    "classification": "OUTSIDE_SPEC_DIAGNOSTIC"
+  },
+  "bounded_grayzone": {
+    "code": 0,
+    "seconds": 22.47,
+    "classification": "OUTSIDE_SPEC_DIAGNOSTIC"
+  },
+  "forced_bus": {
+    "code": 0,
+    "seconds": 37.67,
+    "classification": "RELEASE_GATE"
+  },
+  "B4_33": {
+    "code": 0,
+    "seconds": 257.55,
+    "classification": "RELEASE_GATE"
+  },
+  "B3_21": {
+    "code": 0,
+    "seconds": 32.0,
+    "classification": "RELEASE_GATE"
+  },
+  "fault_1s": {
+    "code": 0,
+    "seconds": 33.88,
+    "classification": "RELEASE_GATE"
+  },
+  "dc": {
+    "code": 0,
+    "seconds": 58.36,
+    "classification": "RELEASE_GATE"
+  },
+  "dc_analytic": {
+    "code": 0,
+    "seconds": 0.14,
+    "classification": "RELEASE_GATE"
+  },
+  "actual_rail": {
+    "code": 0,
+    "seconds": 0.89,
+    "classification": "RELEASE_GATE"
+  },
+  "open_no_recross": {
+    "code": 0,
+    "seconds": 0.22,
+    "classification": "RELEASE_GATE"
+  },
+  "transient_inventory": {
+    "code": 0,
+    "seconds": 0.25,
+    "classification": "RELEASE_GATE"
+  }
+}

@@ -1,5 +1,7 @@
 # Windows 原生签核｜在目标工程独立运行并留证
 
+> **v3 冻结记录（2026-12-12）**　KiCad 10.0.8 与 MATLAB R2023b 的 Windows 原生复验已通过。独立工程内含 B4 输入，复现该次运行请使用[对应命令及验收记录](../Verification/WindowsNative/2026-12-12-01/README.md)。下文保留最初指定 R2026b 的流程。工程暂停投板。
+
 已对照用户交付的 `建板@a8b4c7a` 文件及 B4 输入。目标入口 `RevB5_dot_v2/release/Reproduce_RevB5.ps1` 的 SHA-256 为 `a4b6855905dde3a37f5d3337099b346484b5de2f28bd5537a1cd33bb30e513e0`。**以下是应执行的步骤，不是 Windows/MATLAB 已通过的记录。**
 
 **准备：** Windows PowerShell 5.1 或 7，KiCad 10.0.8 的 `bin`（`kicad-cli.exe`、可导入 pcbnew 的 `python.exe`、`ngspice.dll`），MATLAB R2026b + RF Toolbox。在仓库根检查基线为 `a8b4c7a`，已合入补丁者检查它是祖先。附带的 `B4_cb654ad_复现输入快照.zip`（SHA-256 `ec4221a8e8bab02f3897d9a8979848ba0191c05973f9dbb309d22d5c0912ebcf`）解压到独立目录；`$b4` 指向**解压后的 B4-cb654ad 目录**，不是 ZIP、上级目录或 B5。不要覆盖冻结工程，不把 B4 里的旧 Gerber 当作 B5。

@@ -1,0 +1,40 @@
+{
+  "delivery_files": 329,
+  "source_manifest_sha256": "8ab9e04ffb48fe7ebedba501f4ef359b5a356b4e477885ad79bbdc86c51ff466",
+  "pcb_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+  "staged_sha256": "afea9f6657cb510ae80d9d7b152ea4fc683cf440fb197fabb286943a93038296",
+  "native_run_exit": 0,
+  "native_MATLAB": "R2023b",
+  "matlab_gate": {
+    "numerical_gate": true,
+    "pass_count": 9,
+    "worst_6GHz_S11_dB": -20.0391414848228,
+    "pcb_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8"
+  },
+  "simulation_gates_passed": 18,
+  "transient_counts": {
+    "core": 30,
+    "normal": 22,
+    "warm": 12,
+    "cold": 128,
+    "asym": 108,
+    "warm_tight": 12,
+    "cold_tight": 128,
+    "asym_tight": 108,
+    "ripple_lowtrip": 12,
+    "grayzone": 12,
+    "bounded_grayzone": 13,
+    "forced_bus": 24
+  },
+  "required_and_historical_records_passed": 668,
+  "diagnostic_total": 25,
+  "outside_spec_case": "diag_high_2.35V_20us",
+  "rebound_from_trace_V": 3.3037166300000003,
+  "dc_verdicts": {
+    "PASS": 339,
+    "INFO_NOT_SETTLED": 9,
+    "NOT_POWERED": 28,
+    "INFO_100K": 6
+  },
+  "files_hashed_including_log": 150
+}

@@ -1,0 +1,6 @@
+{
+  "numerical_gate": true,
+  "pass_count": 9,
+  "worst_6GHz_S11_dB": -20.0391414848228,
+  "pcb_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8"
+}

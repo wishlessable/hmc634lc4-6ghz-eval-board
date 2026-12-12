@@ -1,0 +1,24 @@
+{
+  "numpy": "1.22.1",
+  "scipy": "1.8.1",
+  "max_abs_diff_vs_MATLAB_6GHz_dB": {
+    "main_S11": 4.938272013532696e-13,
+    "main_S21": 1.0103029524088925e-13,
+    "THRU_S11": 1.3784529073745944e-12,
+    "THRU_S21": 2.1183055309847987e-13
+  },
+  "max_worst9_diff_vs_v3_sweep_dB": 1.3500311979441904e-13,
+  "worst_main_6GHz_dB": -20.03914148482294,
+  "worst_main_6GHz_case": [
+    0.74,
+    "shuntC"
+  ],
+  "main_passes_at_6GHz": 9,
+  "thru_passes_at_6GHz": 70,
+  "thru_worst_at_6GHz_dB": -15.88948104712923,
+  "nine_case_pass_points_5p8_to_6p2": 22,
+  "nine_case_total_points_5p8_to_6p2": 41,
+  "first_grid_violation_GHz": 6.02,
+  "nominal_worst_dB": -22.767779538883907,
+  "worst9_dB": -17.013338829527992
+}

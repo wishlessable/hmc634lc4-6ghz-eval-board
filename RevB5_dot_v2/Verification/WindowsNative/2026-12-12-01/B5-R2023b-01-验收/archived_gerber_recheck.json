@@ -1,0 +1,24 @@
+{
+  "pcb_sha256": "fb6561536e099e49cdebc5f8492dd8cc07d152ebc4500e22c9c82e1adebd58f8",
+  "zip_sha256": "a460dba5c703b42c8a93aeb1e18df6945c3647b5bd9a53c80318834688e7e243",
+  "membership_pass": true,
+  "files": {
+    "HMC634LC4_6GHz_RevB5-B_Cu.gbr": true,
+    "HMC634LC4_6GHz_RevB5-B_Mask.gbr": true,
+    "HMC634LC4_6GHz_RevB5-B_Paste.gbr": true,
+    "HMC634LC4_6GHz_RevB5-B_Silkscreen.gbr": true,
+    "HMC634LC4_6GHz_RevB5-Edge_Cuts.gbr": true,
+    "HMC634LC4_6GHz_RevB5-F_Cu.gbr": true,
+    "HMC634LC4_6GHz_RevB5-F_Mask.gbr": true,
+    "HMC634LC4_6GHz_RevB5-F_Paste.gbr": true,
+    "HMC634LC4_6GHz_RevB5-F_Silkscreen.gbr": true,
+    "HMC634LC4_6GHz_RevB5-In1_Cu.gbr": true,
+    "HMC634LC4_6GHz_RevB5-In2_Cu.gbr": true,
+    "HMC634LC4_6GHz_RevB5-NPTH.drl": true,
+    "HMC634LC4_6GHz_RevB5-PTH.drl": true,
+    "HMC634LC4_6GHz_RevB5-job.gbrjob": true
+  },
+  "version_pass": true,
+  "crc_pass": true,
+  "pass": true
+}
